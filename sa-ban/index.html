@@ -1087,7 +1087,7 @@ const SHORT={tour:'Tour',boat:'Thuyền',guide:'HDV',photo:'Ảnh',car:'Xe',stay
 const PRICE={
   tour1:{label:'1 ngày', from:'1.200.000đ', unit:'/người'},
   tour2:{label:'2N1Đ', from:'2.900.000đ', unit:'/người'},
-  boat:{from:'500.000đ', unit:'/chuyến', note:'4–8 người, 60–90 phút'},
+  boat:{from:'100.000đ', unit:'/người', note:'khoảng 30 phút theo báo chí, giá chưa chính thức'},
   guide:{from:'600.000đ', unit:'/ngày/đoàn', note:'Trekking vòng hồ, săn mây'},
   photo:{from:'1.500.000đ', unit:'/buổi', note:'2–3 giờ, ~30 ảnh chỉnh màu'},
   car:{from:'900.000đ', unit:'/chiều', note:'Xe 4 chỗ Đông Hà ⇄ Khe Sanh · xe máy từ 150.000đ/ngày'},
@@ -1110,7 +1110,7 @@ const priceHTML=id=>{ if(id==='tour') return `<b>Từ ${PRICE.tour1.from}</b>${P
 const SERVICES=[
   {id:'tour', label:'Đặt tour', hot:true, h:'Tour rừng phong hương', p:'Tour 1 ngày hoặc 2 ngày 1 đêm từ Khe Sanh: thuyền ra rừng phong ngập nước, săn mây Cu Vơ, cà phê đồi và di tích Tà Cơn. Đẹp nhất giữa tháng 12 đến đầu tháng 1.',
    inc:['Thuyền máy có người lái, áo phao cho cả đoàn','Hướng dẫn viên bản địa Vân Kiều – Pa Kô','Ăn trưa đặc sản, nước uống, bảo hiểm du lịch','Tùy chọn: xe đưa đón Đông Hà, Huế, Đà Nẵng']},
-  {id:'boat', label:'Thuê thuyền', h:'Thuê thuyền ra rừng phong', p:'Thuyền máy của người dân từ bến Km 13, chở 4–8 người mỗi chuyến, vòng qua nhánh hồ tây bắc tới các gốc phong ngập nước, khoảng 60–90 phút.',
+  {id:'boat', label:'Thuê thuyền', h:'Thuê thuyền ra rừng phong', p:'Thuyền máy của người dân từ bến Km 13, chở 4–8 người mỗi chuyến, vòng qua nhánh hồ tây bắc tới các gốc phong ngập nước, khoảng 30 phút theo báo chí; từ 4/12/2026 xã Hướng Phùng thí điểm cho thuyền hoạt động lại có kiểm soát.',
    inc:['Giá tính theo chuyến, thỏa thuận trước khi lên thuyền','Có áo phao; trẻ em và người không biết bơi vẫn đi được','Tránh ngày mưa giông, gió lớn trên mặt hồ','Hẹn giờ trước để chủ thuyền chờ sẵn ở bến']},
   {id:'guide', label:'Thuê HDV', h:'Hướng dẫn viên bản địa', p:'Người dẫn đường quen lối mòn quanh hồ, cung trekking 14 km, điểm săn mây và chuyện kể về Khe Sanh – Đường 9.',
    inc:['Dẫn trekking vòng hồ, leo Cu Vơ, lên Voi Mẹp nhiều ngày','Hỗ trợ khai báo khi cắm trại qua đêm ở xã biên giới','Nói tiếng Việt; một số hướng dẫn viên nói tiếng Anh','Giá theo ngày, theo nhóm']},
@@ -1173,7 +1173,7 @@ const ITINS=[
   ['07:00','g_bunboohong','Ăn sáng bún bò ở trung tâm Khe Sanh'],
   ['08:15','caycodon','Dừng chụp ảnh cây cô đơn bên hồ'],
   ['08:45','ben','Mặc áo phao, lên thuyền ở bến Km 13'],
-  ['09:00','phong','Thuyền len giữa rừng phong ngập nước, 60–90 phút'],
+  ['09:00','phong','Thuyền len giữa rừng phong ngập nước, khoảng 30 phút'],
   ['11:30','g_khesanhcoffeef','Cà phê Khe Sanh nhìn ra đồi'],
   ['12:30','g_quanlaoletran','Ăn trưa đặc sản Lào'],
   ['14:30','tacon','Di tích sân bay Tà Cơn'],

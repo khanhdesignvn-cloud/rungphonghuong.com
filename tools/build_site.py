@@ -48,7 +48,7 @@ def price_line(sid):
     if not q: return ''
     if q.get('text'): return f"<b>{q['text']}</b>"
     return f"Từ <b>{q['from']}</b>{q['unit']}" + (f" · {e(q['note'])}" if q.get('note') else '')
-BTN = {'tour': 'Đặt tour', 'boat': 'Thuê thuyền', 'guide': 'Thuê hướng dẫn viên', 'photo': 'Đặt chụp ảnh', 'car': 'Đặt xe', 'stay': 'Giữ chỗ nghỉ', 'contact': 'Nhắn cho chúng tôi'}
+BTN = {'tour': 'Đặt tour', 'boat': 'Hỏi lịch thuyền', 'guide': 'Thuê hướng dẫn viên', 'photo': 'Đặt chụp ảnh', 'car': 'Đặt xe', 'stay': 'Giữ chỗ nghỉ', 'contact': 'Nhắn cho chúng tôi'}
 svc = []
 for s in D['SERVICES']:
     if s['id'] == 'contact': s = dict(s, h='Hỏi nhanh, tư vấn miễn phí')
@@ -91,17 +91,21 @@ def fmt_date(d):
     try:
         y, m, dd = d.split('-'); return f'{dd}/{m}/{y}'
     except Exception: return d or ''
-def art(a, big=False):
+PH = ['thuyen-rung-phong', 'loi-mon-rung', 'dong-nuoc-la-do', 'toan-canh-ho']
+GAL = [('toan-canh-ho', 'g1', 'Rừng phong ven hồ, nhìn từ trên cao'), ('thuyen-rung-phong', 'g2', 'Thuyền len giữa rừng phong ngập nước'),
+       ('loi-mon-rung', 'g3', 'Lối mòn đất đỏ xuyên rừng'), ('dong-nuoc-la-do', 'g4', 'Dòng nước và những tán phong đổi màu')]
+gallery = ''.join(f'<figure class="{c}" data-full="assets/photos/{n}.jpg"><img src="assets/photos/{n}-s.jpg" srcset="assets/photos/{n}-s.jpg 720w, assets/photos/{n}.jpg 1600w" sizes="(max-width:760px) 50vw, 60vw" alt="{e(t)}" loading="lazy"><figcaption>{e(t)}</figcaption></figure>' for n, c, t in GAL)
+def art(a, big=False, idx=0):
     img = f'<img src="{e(a["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nf\')">' if a.get('image') else ''
     nf = '' if a.get('image') else ' nf'
     by = ' · '.join(x for x in [a.get('author'), a.get('outlet')] if x)
     return (f'<a class="art{" big" if big else ""}" href="{e(a["url"])}" target="_blank" rel="noopener">'
-            f'<span class="th{nf}">{img}<span class="src">{e(a.get("outlet",""))}</span></span>'
+            f'<span class="th{nf}" style="background-image:url(assets/photos/{PH[idx % len(PH)]}-s.jpg)">{img}<span class="src">{e(a.get("outlet",""))}</span></span>'
             f'<span class="bd"><time datetime="{a.get("date","")}">{fmt_date(a.get("date",""))}</time><b>{e(a["title"])}</b>'
             f'<span class="by">{e(by)}</span><span class="rd">Đọc bài ↗</span></span></a>')
 items = sorted(PRESS['items'], key=lambda a: a.get('date') or '', reverse=True)
 N = 8 if len(items) >= 8 else 5
-press_html = ''.join(art(a, i == 0) for i, a in enumerate(items[:N]))
+press_html = ''.join(art(a, i == 0, i) for i, a in enumerate(items[:N]))
 outlets = []
 seen = set()
 for a in items:
@@ -113,9 +117,9 @@ for a in items:
 FAQ = [
  ('Rừng phong hương ở đâu?', 'Quanh hồ thủy điện Rào Quán, thuộc các xã Hướng Phùng và Khe Sanh, tỉnh Quảng Trị, cạnh đường Hồ Chí Minh nhánh Tây. Bến thuyền Km 13 là điểm xuống thuyền ra rừng phong ngập nước. Từ Đông Hà khoảng 65 km, từ Huế khoảng 150 km, từ Đà Nẵng khoảng 250 km.'),
  ('Đi mùa nào lá đỏ đẹp nhất?', 'Lá chuyển vàng, cam rồi đỏ từ tháng 10 đến tháng 1. Đẹp nhất thường khoảng giữa tháng 12 đến đầu tháng 1, mùa lá đẹp chỉ 2–3 tuần. Màu lá thay đổi theo năm và thời tiết, nên nhắn trước để hỏi tình trạng lá.'),
- ('Vào rừng phong bằng cách nào?', 'Bằng thuyền máy có người lái của người dân địa phương từ bến Km 13, khoảng 60–90 phút, chở 4–8 người mỗi chuyến. Không có đường bộ đi thẳng tới các gốc phong ngập nước. Cung trekking quanh hồ dài khoảng 14 km, nên đi cùng hướng dẫn viên.'),
+ ('Vào rừng phong bằng cách nào?', 'Bằng thuyền của người dân từ bến Km 13, mỗi chuyến khoảng 30 phút theo báo chí. Ngày 1/12/2026 chính quyền yêu cầu dừng các thuyền tự phát vì chưa đăng ký, cấp phép; xã Hướng Phùng cho thí điểm hoạt động lại từ 4/12 với áo phao đầy đủ và không chở quá số người. Hãy xem mục Thông báo mới nhất và hỏi lại trước khi đi. Cung trekking quanh hồ dài khoảng 14 km, nên đi cùng hướng dẫn viên.'),
  ('Có an toàn không, cần lưu ý gì?', 'Mặc áo phao suốt hành trình, không bơi hay lội ra các gốc phong, không đi khi mưa giông, đi đúng lối mòn vì Quảng Trị còn vật liệu nổ sót lại. Xem đủ 8 lưu ý ở mục An toàn bên dưới.'),
- ('Giá tour và thuê thuyền thế nào?', 'Giá tham khảo: tour 1 ngày từ 1.200.000đ/người, 2N1Đ từ 2.900.000đ/người, thuyền từ 500.000đ/chuyến. Giá chính xác báo theo ngày đi và số người. Hãy thỏa thuận rõ giá thuyền và số người trước khi xuống bến.'),
+ ('Giá tour và thuê thuyền thế nào?', 'Giá tham khảo: tour 1 ngày từ 1.200.000đ/người, 2N1Đ từ 2.900.000đ/người. Báo chí ghi giá đi thuyền khoảng 100.000đ/người cho chuyến 30 phút; mức giá chưa chính thức nên hãy hỏi rõ giá và số người trước khi xuống bến.'),
  ('Ở đâu, ăn gì quanh đó?', 'Khe Sanh và Hướng Phùng có khách sạn, farmstay, homestay và nhiều quán ăn, cà phê. Mục Điểm đến có số điện thoại và nút chỉ đường cho từng nơi. Mùa lá đỏ phòng hết nhanh, nên giữ chỗ sớm.'),
 ]
 faq_html = ''.join(f'<details><summary>{e(q)}<i>+</i></summary><p>{e(a)}</p></details>' for q, a in FAQ)
@@ -125,7 +129,7 @@ faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "main
 # ---- Trải nghiệm ----
 MOODS = [
  ('Săn lá đỏ', 'Giữa 15/12 và 5/1', 'Đỏ cam đậm nhất ở nhánh tây bắc hồ Rào Quán. Đi sáng sớm để có ánh nắng xiên và mặt hồ lặng, tránh cuối tuần đông nếu muốn thuyền riêng.', 'tour'),
- ('Đi thuyền vào rừng', '60–90 phút', 'Thuyền máy len giữa các gốc phong ngập nước. Mặc áo phao, ngồi yên, chụp ảnh từ thuyền thay vì lội ra gốc cây.', 'boat'),
+ ('Đi thuyền vào rừng', '~30 phút', 'Thuyền len giữa các gốc phong ngập nước. Chỉ đi thuyền có áo phao và do xã cho phép, ngồi yên, chụp ảnh từ thuyền thay vì lội ra gốc cây.', 'boat'),
  ('Trekking quanh hồ', 'Khoảng 14 km', 'Lối mòn tuần tra cũ qua dốc, suối, đá rêu, không có biển chỉ dẫn. Nên đi cùng hướng dẫn viên bản địa và không tách đoàn.', 'guide'),
  ('Chụp ảnh, flycam', '2–3 giờ', 'Bộ ảnh mùa lá, săn mây sáng sớm ở Cu Vơ, điện gió lúc hoàng hôn. Flycam chỉ bay ngoài khu vực cấm, đúng quy định vùng biên giới.', 'photo'),
  ('Nghỉ farm, cà phê đồi', 'Khe Sanh', 'Farmstay, homestay Vân Kiều và cà phê nhìn ra đồi. Cà phê Khe Sanh, cơm lam, đặc sản Lào là những món nên thử.', 'stay'),
@@ -137,7 +141,7 @@ sched = STATUS['best']
 out = (tpl.replace('__FONTS__', fonts).replace('__ICON__', icon).replace('__ICON_L__', icon_light)
  .replace('__CHIPS__', chips).replace('__POIS__', poi_html).replace('__SVC__', svc_html)
  .replace('__ITIN_TABS__', ''.join(itin_tabs)).replace('__ITIN_PANELS__', ''.join(itin_panels))
- .replace('__RULES__', rules).replace('__MONTHS__', months_html).replace('__PRESS__', press_html)
+ .replace('__GALLERY__', gallery).replace('__RULES__', rules).replace('__MONTHS__', months_html).replace('__PRESS__', press_html)
  .replace('__OUTLETS__', ''.join(outlets)).replace('__FAQ__', faq_html).replace('__FAQ_LD__', faq_ld)
  .replace('__MOODS_BTN__', moods_btn).replace('__MOODS__', moods_js)
  .replace('__BEST__', sched).replace('__NPOI__', str(len(D['POIS'])))

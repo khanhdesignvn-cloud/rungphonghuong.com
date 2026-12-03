@@ -765,9 +765,9 @@
    "unit": "/người"
   },
   "boat": {
-   "from": "500.000đ",
-   "unit": "/chuyến",
-   "note": "4–8 người, 60–90 phút"
+   "from": "100.000đ",
+   "unit": "/người",
+   "note": "khoảng 30 phút theo báo chí; mức giá chưa chính thức"
   },
   "guide": {
    "from": "600.000đ",
@@ -866,14 +866,14 @@
   },
   {
    "id": "boat",
-   "label": "Thuê thuyền",
-   "h": "Thuê thuyền ra rừng phong",
-   "p": "Thuyền máy của người dân từ bến Km 13, chở 4–8 người mỗi chuyến, vòng qua nhánh hồ tây bắc tới các gốc phong ngập nước, khoảng 60–90 phút.",
+   "label": "Đi thuyền",
+   "h": "Đi thuyền ngắm rừng phong",
+   "p": "Thuyền của người dân từ bến Km 13 đưa khách ra lòng hồ ngắm rừng phong ngập nước, khoảng 30 phút theo báo chí. Từ 4/12/2026 xã Hướng Phùng thí điểm cho thuyền hoạt động lại có kiểm soát; chúng tôi chỉ nhận lịch khi thuyền đủ điều kiện.",
    "inc": [
-    "Giá tính theo chuyến, thỏa thuận trước khi lên thuyền",
-    "Có áo phao; trẻ em và người không biết bơi vẫn đi được",
-    "Tránh ngày mưa giông, gió lớn trên mặt hồ",
-    "Hẹn giờ trước để chủ thuyền chờ sẵn ở bến"
+    "Chỉ đi thuyền có áo phao, không chở quá số người quy định",
+    "Công an, biên phòng và xã trực kiểm tra giai đoạn thí điểm",
+    "Báo giá theo báo chí khoảng 100.000đ/người, chốt lại trước khi xuống bến",
+    "Tránh ngày mưa giông, gió lớn trên mặt hồ"
    ]
   },
   {
@@ -970,7 +970,7 @@
     [
      "09:00",
      "phong",
-     "Thuyền len giữa rừng phong ngập nước, 60–90 phút"
+     "Thuyền len giữa rừng phong ngập nước, khoảng 30 phút"
     ],
     [
      "11:30",

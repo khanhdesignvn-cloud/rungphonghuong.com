@@ -18,6 +18,7 @@
 <meta property="og:image" content="https://rungphonghuong.com/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/photos/toan-canh-ho-s.jpg">
 <link rel="icon" type="image/svg+xml" href="brand/icon-B-thap-phong.svg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"TouristDestination","name":"Rừng phong hương hồ Rào Quán","description":"Rừng phong hương ven và giữa lòng hồ thủy điện Rào Quán, xã Hướng Phùng và Khe Sanh, Quảng Trị. Lá đổi màu vàng, cam, đỏ từ tháng 10 đến tháng 1.","url":"https://rungphonghuong.com/","geo":{"@type":"GeoCoordinates","latitude":16.7075,"longitude":106.683},"touristType":["Trekking","Chụp ảnh","Đi thuyền"]}</script>
 <script type="application/ld+json">__FAQ_LD__</script>
@@ -117,11 +118,10 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .art:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,38,34,.14)}
 .art.big{grid-column:span 2}
 @media(max-width:600px){.art.big{grid-column:auto}}
-.art .th{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,var(--xanh),var(--dem));overflow:hidden}
+.art .th{position:relative;display:block;aspect-ratio:16/9;background:var(--dem) center/cover;overflow:hidden}
 .art.big .th{aspect-ratio:2/1}
 .art .th img{width:100%;height:100%;object-fit:cover;display:block}
 .art .th.nf img{display:none}
-.art .th.nf:before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 47'%3E%3Cpath d='M20 18C24.55 24.6 30.4 28.2 33 30 20 27.8 7 30 7 30 9.6 28.2 15.45 24.6 20 18Z' fill='%23C44125'/%3E%3C/svg%3E") center/70px no-repeat;opacity:.5}
 .src{position:absolute;left:12px;top:12px;background:rgba(10,38,34,.82);color:var(--kem);font-size:12px;padding:5px 12px 3px;border-radius:999px;backdrop-filter:blur(6px)}
 .art .bd{display:flex;flex-direction:column;gap:8px;padding:18px 20px 20px;flex:1}
 .art time{font-size:12.5px;color:var(--mo);letter-spacing:.06em}
@@ -138,6 +138,35 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 @media(max-width:760px){.stats .wrap{grid-template-columns:1fr 1fr}}
 .stat b{display:block;font-family:var(--display);font-weight:normal;font-size:clamp(34px,5.6vw,58px);line-height:1;color:var(--vang)}
 .stat span{display:block;font-size:13.5px;color:rgba(251,244,227,.82);margin-top:6px;line-height:1.4}
+
+
+
+/* THÔNG BÁO */
+.notice{background:#FFF0E8;border-top:4px solid var(--do);padding:34px 0}
+.notice .wrap{display:grid;grid-template-columns:auto 1fr;gap:18px 26px;align-items:start}
+@media(max-width:760px){.notice .wrap{grid-template-columns:1fr}}
+.notice .tg{font-family:var(--display);text-transform:uppercase;font-size:15px;letter-spacing:.14em;color:#fff;background:var(--do);border-radius:999px;padding:7px 16px 4px;white-space:nowrap}
+.notice h2{font-size:clamp(24px,3.6vw,38px);line-height:1.02;margin:0 0 12px}
+.notice ul{margin:0;padding:0 0 0 20px;color:var(--nau);font-size:15px;display:grid;gap:7px}
+.notice li b{color:var(--than)}
+.notice .src{position:static;display:inline;background:none;color:var(--do);padding:0;backdrop-filter:none;font-size:13px}
+.notice .src a{color:var(--do);white-space:nowrap}
+.notice p{margin-top:12px;font-size:14.5px;color:var(--than)}
+
+/* ẢNH */
+.intro{background:linear-gradient(180deg,rgba(10,38,34,.90),rgba(10,38,34,.96)),url(assets/photos/toan-canh-ho-s.jpg) center/cover}
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:30px}
+.gal figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:var(--dem);cursor:zoom-in;min-width:0}
+.gal figure img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;background:linear-gradient(transparent,rgba(6,23,20,.82));color:var(--giay);font-size:13.5px;line-height:1.35}
+.gal .g1{grid-column:span 4;aspect-ratio:16/10}
+.gal .g2{grid-column:span 2;aspect-ratio:auto}
+.gal .g3,.gal .g4{grid-column:span 3;aspect-ratio:3/2}
+@media(max-width:760px){.gal{grid-template-columns:1fr 1fr}.gal .g1{grid-column:span 2;aspect-ratio:3/2}.gal .g2,.gal .g3,.gal .g4{grid-column:span 1;aspect-ratio:4/5}.gal .g3,.gal .g4{grid-column:span 1}.gal figcaption{font-size:12px;padding:26px 10px 9px}}
+.lb{position:fixed;inset:0;z-index:70;background:rgba(6,23,20,.94);display:none;align-items:center;justify-content:center;padding:16px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:14px}
 
 /* TRẢI NGHIỆM */
 .mood-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
@@ -318,6 +347,23 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 
 <div class="ticker" aria-hidden="true"><div class="row" id="ticker"></div></div>
 
+
+<aside class="notice" id="thong-bao" aria-label="Thông báo mới nhất">
+  <div class="wrap">
+    <span class="tg">Cập nhật 3/12/2026</span>
+    <div>
+      <h2>Thuyền ngắm rừng phong: dừng rồi thí điểm lại từ 4/12.</h2>
+      <ul>
+        <li><b>1/12:</b> Công an tỉnh Quảng Trị và UBND xã Hướng Phùng yêu cầu dừng các đò tự phát chở khách trên hồ Rào Quán vì chưa đăng ký, đăng kiểm, cấp phép, người lái chưa có chứng chỉ. <span class="src">(<a href="https://vnexpress.net/quang-tri-dung-hoat-dong-cheo-do-dua-khach-ngam-rung-phong-huong-5151405.html" target="_blank" rel="noopener">VnExpress</a> · <a href="https://dantri.com.vn/du-lich/quang-tri-dung-cheo-do-tu-phat-dua-khach-ngam-rung-cay-doi-nhieu-mau-la-20261203082740587.htm" target="_blank" rel="noopener">Dân trí</a>)</span></li>
+        <li><b>Từ 4/12:</b> xã Hướng Phùng thí điểm cho thuyền hoạt động lại, với điều kiện đủ áo phao và phao cứu sinh, không chở quá số người; công an và biên phòng lập tổ trực kiểm tra. Các hộ được hướng dẫn hoàn thiện hồ sơ pháp lý. <span class="src">(<a href="https://tuoitre.vn/thuyen-dua-khach-ngam-rung-phong-huong-o-quang-tri-hoat-dong-lai-tu-ngay-4-12-10026120311324146.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>)</span></li>
+        <li><b>Khu rừng</b> thuộc phạm vi quản lý của Ban Quản lý rừng phòng hộ Hướng Hóa – Đakrông, giáp hồ thủy lợi – thủy điện. Không bơi lội tự phát, không chèo SUP, không vào khu vực bảo vệ đập, không phá rừng, không xả rác. <span class="src">(<a href="https://tienphong.vn/rung-phong-huong-dep-nhu-troi-au-noi-lo-du-lich-tu-phat-post1899042.tpo" target="_blank" rel="noopener">Tiền Phong</a>)</span></li>
+        <li><b>Dự kiến 2027:</b> xã tính khai thác du lịch bài bản hơn, kết nối các điểm tham quan. <span class="src">(<a href="https://tuoitre.vn/thuyen-dua-khach-ngam-rung-phong-huong-o-quang-tri-hoat-dong-lai-tu-ngay-4-12-10026120311324146.htm" target="_blank" rel="noopener">Tuổi Trẻ</a>)</span></li>
+      </ul>
+      <p>Chúng tôi chỉ nhận lịch đi thuyền khi thuyền đủ điều kiện theo quy định mới nhất. Tình hình thay đổi nhanh, hãy nhắn hỏi lại trước ngày đi.</p>
+    </div>
+  </div>
+</aside>
+
 <section id="tin-tuc">
   <div class="wrap">
     <div class="press-head rv">
@@ -336,11 +382,25 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 <div class="stats">
   <div class="wrap">
     <div class="stat rv"><b>14 km</b><span>Cung trekking quanh hồ Rào Quán</span></div>
-    <div class="stat rv"><b>60–90′</b><span>Đi thuyền vào rừng phong ngập nước</span></div>
+    <div class="stat rv"><b>~30′</b><span>Một chuyến thuyền ngắm rừng phong (theo báo chí)</span></div>
     <div class="stat rv"><b>6,9 km²</b><span>Mặt hồ Rào Quán, cao khoảng 480 m</span></div>
     <div class="stat rv"><b>2–3 tuần</b><span>Mùa lá đỏ đẹp nhất mỗi năm</span></div>
   </div>
 </div>
+
+
+<section class="dark" id="anh" style="background:var(--deep)">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Mùa lá qua ảnh</div>
+      <h2 class="h2">Nhìn từ trên cao<br>và từ mặt nước.</h2>
+      <p class="lead">Rừng phong hương đổi màu từ vàng sang cam, rồi đỏ. Bấm vào ảnh để xem lớn.</p>
+    </div>
+    <div class="gal rv">__GALLERY__</div>
+    <p class="note rv">Ảnh minh hoạ mùa lá đỏ do chủ trang cung cấp; bản quyền thuộc tác giả ảnh.</p>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Xem ảnh"><img alt=""></div>
 
 <section class="dark" id="trai-nghiem">
   <div class="wrap">
@@ -414,7 +474,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     <div class="rv">
       <div class="eyebrow">Vị trí</div>
       <h2 class="h2">Cạnh đường Hồ Chí Minh<br>nhánh Tây.</h2>
-      <p class="lead">Hồ Rào Quán nằm ở Hướng Phùng và Khe Sanh, Quảng Trị, gần cửa khẩu Lao Bảo. Từ bến thuyền Km 13 ra rừng phong khoảng 60–90 phút đi thuyền.</p>
+      <p class="lead">Hồ Rào Quán nằm ở Hướng Phùng và Khe Sanh, Quảng Trị, gần cửa khẩu Lao Bảo. Từ bến thuyền Km 13 ra rừng phong khoảng 30 phút đi thuyền, khi thuyền được phép hoạt động.</p>
     </div>
     <div class="dist rv">
       <div><b>~65 km</b><span>từ Đông Hà</span></div>
@@ -486,7 +546,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 var NOTIFY={endpoint:'https://formsubmit.co/ajax/dd637a1b9e44491b5da94360143241d7',telegram:null};
 var MOODS=__MOODS__;
-var SVC_LABEL={tour:'Đặt tour',boat:'Thuê thuyền',guide:'Thuê HDV',photo:'Chụp hình',car:'Đặt xe',stay:'Lưu trú'};
+var PH=['assets/photos/thuyen-rung-phong-s.jpg','assets/photos/loi-mon-rung-s.jpg','assets/photos/dong-nuoc-la-do-s.jpg','assets/photos/toan-canh-ho-s.jpg'];
+var SVC_LABEL={tour:'Đặt tour',boat:'Đi thuyền',guide:'Thuê HDV',photo:'Chụp hình',car:'Đặt xe',stay:'Lưu trú'};
 function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('show')},3200)}
 /* nav */
 var nav=$('#nav'),bg=$('#burger');
@@ -502,6 +563,9 @@ for(var i=0;i<2;i++)words.forEach(function(w){h+='<span>'+w+'</span><span>✦</s
 /* reveal */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
 $$('.rv').forEach(function(el){io.observe(el)});
+/* ảnh */
+var lb=$('#lb');$$('.gal figure').forEach(function(f){f.onclick=function(){$('img',lb).src=f.dataset.full;lb.classList.add('on')}});
+lb.onclick=function(){lb.classList.remove('on')};document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
 /* trải nghiệm */
 function mood(i){var m=MOODS[i];$$('#moods button').forEach(function(b,k){b.classList.toggle('on',k===i)});
   $('#answer').innerHTML='<div class="d">'+m[0]+'</div><span class="when">'+m[1]+'</span><p>'+m[2]+'</p><a class="btn red" href="#lien-he" data-svc="'+m[3]+'">Hỏi giá và lịch</a>';
@@ -522,7 +586,7 @@ var sel={};
 function bindSvc(root){$$('[data-svc]',root||document).forEach(function(b){b.onclick=function(e){var k=b.dataset.svc;var label=SVC_LABEL[k]||k;pre(label)}});$$('[data-pre]',root||document).forEach(function(b){b.onclick=function(){pre(b.dataset.pre)}})}
 function pre(label){var ta=$('#form [name=note]');var tag='['+label+']';if(ta.value.indexOf(tag)<0)ta.value=(tag+' '+ta.value).trim()+' ';setTimeout(function(){location.hash='#lien-he';ta.focus({preventScroll:true})},50)}
 bindSvc();
-var CH=['Tour 1 ngày','Tour 2N1Đ','Thuê thuyền','Thuê HDV','Chụp ảnh','Xe đưa đón','Homestay','Hỏi tình trạng lá'];
+var CH=['Tour 1 ngày','Tour 2N1Đ','Đi thuyền','Thuê HDV','Chụp ảnh','Xe đưa đón','Homestay','Hỏi tình trạng lá'];
 $('#chips').innerHTML=CH.map(function(c){return '<button type="button">'+c+'</button>'}).join('');
 $$('#chips button').forEach(function(b){b.onclick=function(){var on=b.classList.toggle('on');var ta=$('#form [name=note]'),tag='['+b.textContent+']';
   if(on&&ta.value.indexOf(tag)<0)ta.value=(tag+' '+ta.value).trim()+' ';if(!on)ta.value=ta.value.replace(tag+' ','').replace(tag,'')}});
@@ -546,7 +610,7 @@ fetch('data/press.json?t='+Math.floor(Date.now()/3600000)).then(function(r){retu
   $('#articles').innerHTML=it.slice(0,it.length>=8?8:5).map(function(a,i){
     var img=a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nf\')">':'';
     var by=[a.author,a.outlet].filter(Boolean).join(' · ');
-    return '<a class="art'+(i===0?' big':'')+'" href="'+esc(a.url)+'" target="_blank" rel="noopener"><span class="th'+(a.image?'':' nf')+'">'+img+'<span class="src">'+esc(a.outlet)+'</span></span><span class="bd"><time datetime="'+esc(a.date)+'">'+fd(a.date)+'</time><b>'+esc(a.title)+'</b><span class="by">'+esc(by)+'</span><span class="rd">Đọc bài ↗</span></span></a>'}).join('');
+    return '<a class="art'+(i===0?' big':'')+'" href="'+esc(a.url)+'" target="_blank" rel="noopener"><span class="th'+(a.image?'':' nf')+'" style="background-image:url('+PH[i%PH.length]+')">'+img+'<span class="src">'+esc(a.outlet)+'</span></span><span class="bd"><time datetime="'+esc(a.date)+'">'+fd(a.date)+'</time><b>'+esc(a.title)+'</b><span class="by">'+esc(by)+'</span><span class="rd">Đọc bài ↗</span></span></a>'}).join('');
   var seen={},o='';it.forEach(function(a){if(seen[a.domain])return;seen[a.domain]=1;o+='<a class="ol" href="https://'+esc(a.domain)+'/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain='+esc(a.domain)+'&sz=64" alt="" width="22" height="22" loading="lazy" referrerpolicy="no-referrer"><span>'+esc(a.outlet)+'</span></a>'});
   $('#outlets').innerHTML=o}).catch(function(){});
 })();
