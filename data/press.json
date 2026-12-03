@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:13+07:00",
+ "updated": "2026-12-03T20:26+07:00",
  "items": [
   {
    "url": "https://www.vietnam.vn/thi-diem-khai-thac-du-lich-tai-rung-phong-huong-va-long-ho-thuy-dien-quang-tri",
@@ -52,6 +52,16 @@
    "added": "2026-12-03"
   },
   {
+   "url": "https://www.vietnam.vn/quang-tri-dung-hoat-dong-cheo-do-tu-phat-dua-khach-ngam-rung-phong-huong",
+   "title": "Quảng Trị dừng hoạt động chèo đò tự phát đưa khách ngắm rừng phong hương",
+   "outlet": "Vietnam.vn",
+   "domain": "vietnam.vn",
+   "date": "2026-12-02",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/02/1796209538229_quang-tri-dung-hoat-dong-cheo-do-tu-phat-dua-khach-ngam-rung-phong-huong-2469.jpeg",
+   "author": "VietNamNet",
+   "added": "2026-12-03"
+  },
+  {
    "url": "https://tienphong.vn/rung-phong-huong-dep-nhu-troi-au-noi-lo-du-lich-tu-phat-post1899042.tpo",
    "title": "Rừng phong hương đẹp như 'trời Âu' nỗi lo du lịch tự phát",
    "outlet": "Tiền Phong",
@@ -68,6 +78,16 @@
    "domain": "vietnam.vn",
    "date": "2026-12-01",
    "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/01/1796122822748_01a23035-017b-7049-9a96-4e35e5bcea75.jpeg",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.vietnam.vn/rung-phong-huong-dep-nhu-troi-au",
+   "title": "Rừng phong hương đẹp như 'trời Âu'",
+   "outlet": "Vietnam.vn",
+   "domain": "vietnam.vn",
+   "date": "2026-12-01",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/01/1796097750963_sau-sau-doc-ho-rao-quan-jpg.webp",
    "author": null,
    "added": "2026-12-03"
   },
@@ -159,6 +179,46 @@
    "date": "2025-11-22",
    "image": "https://kenh14cdn.com/thumb_w/1200/203336854389633024/2025/11/22/avatar1763821294331-176382129492617368561-134-0-500-700-crop-17638213520361451130523.jpg",
    "author": "Thu Phương",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.24h.com.vn/du-lich-24h/rung-phong-huong-quang-tri-doi-mau-dep-nhu-troi-au-c76a1711339.html",
+   "title": "Rừng phong hương Quảng Trị đổi màu đẹp như trời Âu",
+   "outlet": "24h",
+   "domain": "24h.com.vn",
+   "date": "2025-11-21",
+   "image": "https://cdn.24h.com.vn/upload/4-2025/images/2025-11-04/rungphong61-1762223872-531-width740height495-auto-crop-watermark.jpg",
+   "author": "Tin Tức 24h",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.24h.com.vn/du-lich-24h/me-man-rung-phong-huong-quang-tri-mua-la-doi-sac-dep-tua-chau-au-c76a1715068.html",
+   "title": "Mê mẩn rừng Phong Hương Quảng Trị mùa lá đổi sắc đẹp tựa châu Âu",
+   "outlet": "24h",
+   "domain": "24h.com.vn",
+   "date": "2025-11-18",
+   "image": "https://cdn.24h.com.vn/upload/4-2025/images/2025-11-18/adt1763454280-rung-phong1-4567__anh_cat_3_2-auto-crop.webp",
+   "author": "Tin Tức 24h",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://kenh14.vn/ngo-ngang-canh-sac-rung-phong-huong-mua-thay-la-215250108142148829.chn",
+   "title": "Ngỡ ngàng cảnh sắc rừng Phong Hương mùa thay lá",
+   "outlet": "Kenh14",
+   "domain": "kenh14.vn",
+   "date": "2025-01-08",
+   "image": "https://kenh14cdn.com/thumb_w/1200/203336854389633024/2025/1/8/lyquangtrikhoang70kmdukhachcothementheoquoclo14denxahuongphungsaudotieptucdivaohothuydiensegapcanh-1736320620276-1736320-116-239-619-1200-crop-17363208081252135162052.jpg",
+   "author": "CTV Nguyễn Trình/VOV-Miền Trung",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.24h.com.vn/du-lich-24h/ngan-ngo-giua-rung-phong-huong-mua-thay-la-c76a1536695.html",
+   "title": "Ngẩn ngơ giữa rừng phong hương mùa thay lá",
+   "outlet": "24h",
+   "domain": "24h.com.vn",
+   "date": "2024-01-18",
+   "image": "https://cdn.24h.com.vn/upload/1-2024/images/2024-01-17/adt1705510203-1705473342-dji_20240109162244_0027_d__anh_cat_3_2-auto-crop-watermark.jpg",
+   "author": "Tin Tức 24h",
    "added": "2026-12-03"
   },
   {
