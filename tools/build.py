@@ -1,5 +1,5 @@
 """Ghép sa bàn 3D Mùa Phong Khe Sanh: python3 tools/build.py
-  -> index.html        (trang đầy đủ, đưa lên hosting)
+  -> sa-ban/index.html (sa bàn 3D, nhúng ở trang chủ bằng iframe)
   -> artifact.html     (bản xem trước trên Claude)
 Sửa giao diện/logic trong tools/sa-ban-template.html, dữ liệu trong tools/data/."""
 import json, os, re
@@ -19,10 +19,11 @@ t = (t.replace('__FONTS__', open(f'{T}/data/fonts.css').read())
       .replace('__BADGE__', '<span class="badge">Bản xem trước · địa hình tạm</span>' if placeholder else '')
       .replace('__DATANOTE__', 'Địa hình, bờ hồ và tuyến đường hiện là bản dựng tạm, đang chờ thay bằng dữ liệu SRTM và OpenStreetMap.' if placeholder
                else 'Địa hình từ dữ liệu độ cao SRTM (AWS Terrain Tiles), bờ hồ và tuyến đường từ OpenStreetMap.'))
-open(f'{ROOT}/index.html', 'w', encoding='utf-8').write(t)
+os.makedirs(f'{ROOT}/sa-ban', exist_ok=True)
+open(f'{ROOT}/sa-ban/index.html', 'w', encoding='utf-8').write(t)
 # bản artifact: bỏ khung tài liệu, giữ nguyên nội dung head/body
 a = re.sub(r'<!DOCTYPE html>\s*<html[^>]*>\s*<head>\s*', '', t, count=1)
 a = re.sub(r'<meta charset="utf-8">\s*<meta name="viewport"[^>]*>\s*', '', a, count=1)
 a = a.replace('</head>\n<body>\n', '\n', 1).replace('</body>\n</html>\n', '')
 open(f'{ROOT}/artifact.html', 'w', encoding='utf-8').write(a)
-print('index.html', len(t), '| artifact.html', len(a), '| placeholder' if placeholder else '| real data')
+print('sa-ban/index.html', len(t), '| artifact.html', len(a), '| placeholder' if placeholder else '| real data')

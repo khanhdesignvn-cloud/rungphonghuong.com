@@ -1,0 +1,1106 @@
+{
+ "CAT": {
+  "phong": {
+   "label": "Rừng phong",
+   "color": "#C44125"
+  },
+  "water": {
+   "label": "Hồ & thuyền",
+   "color": "#3E8E8A"
+  },
+  "cloud": {
+   "label": "Săn mây & gió",
+   "color": "#EFCB8F"
+  },
+  "history": {
+   "label": "Ký ức Khe Sanh",
+   "color": "#8A7B66"
+  },
+  "nature": {
+   "label": "Thác & núi",
+   "color": "#8FAE86"
+  },
+  "stay": {
+   "label": "Lưu trú & farm",
+   "color": "#E0603F"
+  },
+  "food": {
+   "label": "Ăn uống & cà phê",
+   "color": "#D9A43C"
+  },
+  "hub": {
+   "label": "Đô thị & cửa khẩu",
+   "color": "#F6E7C9"
+  }
+ },
+ "POIS": [
+  {
+   "id": "phong",
+   "name": "Rừng phong hương Rào Quán",
+   "short": "Rừng phong hương",
+   "cat": "phong",
+   "lat": 16.7075,
+   "lon": 106.683,
+   "big": true,
+   "desc": "Phong hương (sau sau, Liquidambar formosana) mọc ven bờ và ngập nước quanh nhánh tây bắc hồ Rào Quán, gần bến Km 13. Lá ba thùy chuyển vàng, cam rồi đỏ từ tháng 10 đến tháng 1.",
+   "warn": [
+    "Chỉ tiếp cận bằng thuyền từ bến Km 13",
+    "Không leo lên các gốc cây ngập nước để chụp ảnh",
+    "Mùa lá đẹp chỉ 2–3 tuần, mực nước có thể thấp khi hồ xả"
+   ]
+  },
+  {
+   "id": "ben",
+   "name": "Bến thuyền Km 13",
+   "short": "Bến thuyền Km 13",
+   "cat": "phong",
+   "lat": 16.7128354,
+   "lon": 106.6757503,
+   "desc": "Điểm ngắm rừng phong xã Hướng Phùng, cạnh đường Hồ Chí Minh nhánh Tây, ở cuối một nhánh hồ nhỏ. Thuyền máy của người dân chở khách ra lòng hồ và rừng phong ngập nước.",
+   "warn": [
+    "Đoạn từ đường nhựa xuống bến là đường đất đỏ, trơn khi mưa; xe gầm thấp dễ chạm gầm",
+    "Hỏi kỹ lối xuống bến, có lối dễ đi hơn cách vài trăm mét",
+    "Thỏa thuận giá thuyền và số người trước khi lên thuyền"
+   ]
+  },
+  {
+   "id": "ho",
+   "name": "Hồ thủy điện Rào Quán",
+   "short": "Hồ Rào Quán",
+   "cat": "water",
+   "lat": 16.6963813,
+   "lon": 106.6945909,
+   "desc": "Hồ chứa lớn nhất vùng Hướng Hóa, mặt nước khoảng 6,9 km² theo OpenStreetMap, cao khoảng 480 m. Bao quanh là Cu Vơ, các đồi điện gió và rừng phong.",
+   "warn": [
+    "Mực nước thay đổi theo mùa và lịch vận hành thủy điện",
+    "Không bơi ở lòng hồ sâu, không câu cá ở mép bờ dựng đứng"
+   ]
+  },
+  {
+   "id": "caycodon",
+   "name": "Cây cô đơn hồ Rào Quán",
+   "short": "Cây cô đơn",
+   "cat": "water",
+   "lat": 16.6901292,
+   "lon": 106.6909101,
+   "desc": "Cây đơn độc bên mép hồ phía nam, sát đường Hồ Chí Minh nhánh Tây. Điểm dừng chụp ảnh nhanh, lối vào là đường đất ngắn.",
+   "warn": [
+    "Lối đất từ đường HCM vào trơn và lầy sau mưa",
+    "Không tắm hồ tại đây"
+   ]
+  },
+  {
+   "id": "dap",
+   "name": "Đập thủy điện Rào Quán",
+   "short": "Đập Rào Quán",
+   "cat": "water",
+   "lat": 16.6808,
+   "lon": 106.7031,
+   "desc": "Đầu phía nam lòng hồ, nơi sông Rào Quán chảy về Khe Sanh. Nước được dẫn tiếp về hồ và nhà máy thủy điện Hạ Rào Quán."
+  },
+  {
+   "id": "cuvo",
+   "name": "Đỉnh Cu Vơ",
+   "short": "Đỉnh Cu Vơ · 881 m",
+   "cat": "cloud",
+   "lat": 16.6897249,
+   "lon": 106.6617858,
+   "desc": "Đồi 881 Nam trong chiến tranh, nay có điện gió trên đỉnh. Điểm ngắm bình minh, săn mây và nhìn xuống hồ Rào Quán.",
+   "warn": [
+    "Lên đỉnh trước 6 giờ sáng để săn mây, mang áo ấm",
+    "Đường lên dốc, nên đi xe số hoặc ô tô gầm cao"
+   ]
+  },
+  {
+   "id": "santan",
+   "name": "Điểm săn mây điện gió Hướng Tân",
+   "short": "Săn mây Hướng Tân",
+   "cat": "cloud",
+   "lat": 16.677293,
+   "lon": 106.6872232,
+   "desc": "Đồi cỏ giữa các tua-bin phía nam hồ. Mây đẹp từ khoảng 5:30 đến 7:00 sáng, chiều có hoàng hôn."
+  },
+  {
+   "id": "diengio",
+   "name": "Điện gió Hướng Tân",
+   "short": "Điện gió Hướng Tân",
+   "cat": "cloud",
+   "lat": 16.6642596,
+   "lon": 106.698809,
+   "desc": "Cụm tua-bin trên đồi phía bắc trung tâm Khe Sanh. Đường lên dễ đi, ô tô thường đỗ ngoài barie rồi đi bộ vào."
+  },
+  {
+   "id": "tacon",
+   "name": "Di tích sân bay Tà Cơn",
+   "short": "Sân bay Tà Cơn",
+   "cat": "history",
+   "lat": 16.6537081,
+   "lon": 106.7244466,
+   "desc": "Đầu cầu hàng không của cụm cứ điểm Khe Sanh giai đoạn 1966–1968, nay là khu di tích có bảo tàng, máy bay, xe tăng và hầm hào."
+  },
+  {
+   "id": "tuongdai",
+   "name": "Tượng đài Chiến thắng Khe Sanh",
+   "short": "Tượng đài Khe Sanh",
+   "cat": "history",
+   "lat": 16.6350962,
+   "lon": 106.7414747,
+   "desc": "Ngay trung tâm Khe Sanh, nơi QL9 gặp đường Hồ Chí Minh nhánh Tây. Điểm tập kết của nhiều tour."
+  },
+  {
+   "id": "baothap",
+   "name": "Bảo tháp Khe Sanh",
+   "short": "Bảo tháp Khe Sanh",
+   "cat": "history",
+   "lat": 16.6236171,
+   "lon": 106.738449,
+   "desc": "Công trình tháp trên đường Hùng Vương, phía nam trung tâm Khe Sanh."
+  },
+  {
+   "id": "langvay",
+   "name": "Di tích Căn cứ Làng Vây",
+   "short": "Làng Vây",
+   "cat": "history",
+   "lat": 16.6003884,
+   "lon": 106.6683026,
+   "desc": "Di tích chiến thắng căn cứ Làng Vây trên QL9, giữa Khe Sanh và Lao Bảo."
+  },
+  {
+   "id": "laobao",
+   "name": "Di tích Nhà tù Lao Bảo",
+   "short": "Nhà tù Lao Bảo",
+   "cat": "history",
+   "lat": 16.6107571,
+   "lon": 106.5880982,
+   "desc": "Một trong năm nhà tù lớn thời Pháp, nay còn lại phế tích. Gần cửa khẩu quốc tế Lao Bảo."
+  },
+  {
+   "id": "cuakhau",
+   "name": "Cửa khẩu quốc tế Lao Bảo",
+   "short": "Cửa khẩu Lao Bảo",
+   "cat": "hub",
+   "lat": 16.6232255,
+   "lon": 106.5906508,
+   "desc": "Cửa khẩu đường bộ sang Lào trên QL9, nhiều xe tải và xe khách qua lại. Mở cửa khoảng 7:00–22:00."
+  },
+  {
+   "id": "khesanh",
+   "name": "Trung tâm xã Khe Sanh",
+   "short": "Khe Sanh",
+   "cat": "hub",
+   "lat": 16.6294268,
+   "lon": 106.7403677,
+   "desc": "Chợ Khe Sanh và các phố Hùng Vương, Lê Duẩn. Chợ họp từ sáng sớm, có cà phê và đặc sản địa phương."
+  },
+  {
+   "id": "homi",
+   "name": "Homi Coffee",
+   "short": "Homi Coffee",
+   "cat": "food",
+   "rating": "4,5★ (415)",
+   "addr": "QL9, Lương Lễ",
+   "lat": 16.6363652,
+   "lon": 106.7585293,
+   "desc": "Quán cà phê ven QL9 phía đông Khe Sanh, nhìn xuống thung lũng sông. Bán cả cà phê hạt địa phương."
+  },
+  {
+   "id": "retro",
+   "name": "Retro Khe Sanh",
+   "short": "Retro Khe Sanh",
+   "cat": "stay",
+   "lat": 16.6353849,
+   "lon": 106.7573972,
+   "phone": "0911222678",
+   "rating": "4,4★ (253)",
+   "addr": "Lương Lễ, Khe Sanh",
+   "desc": "Cà phê, phòng nghỉ và glamping trên sườn đồi cạnh QL9, view thung lũng."
+  },
+  {
+   "id": "mori",
+   "name": "Mori Khe Sanh",
+   "short": "Mori Khe Sanh",
+   "cat": "food",
+   "lat": 16.6359417,
+   "lon": 106.7581291,
+   "desc": "Quán cà phê, quán ăn ven đường Lương Lễ, cùng cụm với Homi và Retro."
+  },
+  {
+   "id": "vuonnd",
+   "name": "Farm Stay Vườn Nhiệt Đới",
+   "short": "Vườn Nhiệt Đới",
+   "cat": "stay",
+   "lat": 16.6365398,
+   "lon": 106.7483397,
+   "phone": "0912568772",
+   "rating": "4,8★ (136)",
+   "addr": "Tân Xuyên, Khe Sanh",
+   "desc": "Farmstay với các căn bungalow ở thôn Tân Xuyên, gần trung tâm."
+  },
+  {
+   "id": "valley",
+   "name": "Khe Sanh Valley Farm",
+   "short": "Valley Farm",
+   "cat": "stay",
+   "lat": 16.6493351,
+   "lon": 106.7165925,
+   "phone": "0835877689",
+   "rating": "4,4★ (68)",
+   "desc": "Nhà hàng vườn bên hồ nhỏ gần Tà Cơn, rau trái tự trồng."
+  },
+  {
+   "id": "rose",
+   "name": "Rose Farm",
+   "short": "Rose Farm",
+   "cat": "stay",
+   "lat": 16.6762279,
+   "lon": 106.6954895,
+   "phone": "0366612345",
+   "rating": "4,4★ (104)",
+   "desc": "Vườn hoa, điểm chụp ảnh gần cụm điện gió Hướng Tân trên đường lên hồ."
+  },
+  {
+   "id": "charm",
+   "name": "Charm Cafe & More (Ruộng)",
+   "short": "Charm Cafe",
+   "cat": "food",
+   "lat": 16.6586976,
+   "lon": 106.7119231,
+   "desc": "Cà phê sân vườn nhiều hoa, nhìn ra đồi và tua-bin điện gió."
+  },
+  {
+   "id": "voimep",
+   "name": "Đỉnh Voi Mẹp · 1.707 m",
+   "short": "Voi Mẹp · 1.707 m",
+   "cat": "nature",
+   "lat": 16.7685011,
+   "lon": 106.7128209,
+   "desc": "Nóc nhà Quảng Trị, còn gọi Tá Linh Sơn, giáp ranh Hướng Linh, Hướng Sơn và Hướng Hiệp. Rừng nguyên sinh, dốc đá, nhiều suối; leo núi nhiều ngày.",
+   "warn": [
+    "Chỉ leo cùng hướng dẫn viên và đơn vị có kinh nghiệm",
+    "Đêm trên núi rất lạnh, đường mòn không rõ, nhiều suối đá"
+   ]
+  },
+  {
+   "id": "chenhvenh",
+   "name": "Du lịch cộng đồng Chênh Vênh",
+   "short": "Bản Chênh Vênh",
+   "cat": "nature",
+   "lat": 16.7691204,
+   "lon": 106.5764629,
+   "desc": "Làng du lịch cộng đồng của đồng bào Vân Kiều ở xã Hướng Phùng, ven đường Hồ Chí Minh nhánh Tây."
+  },
+  {
+   "id": "thaccv",
+   "name": "Thác Chênh Vênh",
+   "short": "Thác Chênh Vênh",
+   "cat": "nature",
+   "lat": 16.7741661,
+   "lon": 106.5792438,
+   "desc": "Thác nhỏ cạnh bản Chênh Vênh, đi bộ khoảng 5 phút từ đường lớn, có bậc tre xuống suối.",
+   "warn": [
+    "Bậc tre và đá suối trơn",
+    "Không xuống tắm khi nước lớn sau mưa"
+   ]
+  },
+  {
+   "id": "tapuong",
+   "name": "Thác Tà Puồng",
+   "short": "Thác Tà Puồng",
+   "cat": "nature",
+   "lat": 16.865916,
+   "lon": 106.5791456,
+   "desc": "Thác ở xã Hướng Lập, cách đường HCM nhánh Tây khoảng 800–900 m đường mòn ven suối. Gần đó có đồng lúa Tà Puồng.",
+   "warn": [
+    "Đường mòn có đoạn leo đá, nhiều vắt vào mùa mưa",
+    "Nước chảy xiết, cân nhắc trước khi tắm"
+   ]
+  },
+  {
+   "id": "dongtapuong",
+   "name": "Đồng lúa Tà Puồng",
+   "short": "Đồng lúa Tà Puồng",
+   "cat": "nature",
+   "lat": 16.861572,
+   "lon": 106.57839,
+   "desc": "Ruộng bậc thang nhỏ của bản Tà Puồng dưới chân núi, đẹp nhất mùa lúa chín."
+  },
+  {
+   "id": "huongphung",
+   "name": "Trung tâm xã Hướng Phùng",
+   "short": "Hướng Phùng",
+   "cat": "hub",
+   "lat": 16.7432538,
+   "lon": 106.5791868,
+   "desc": "Trung tâm xã biên giới Hướng Phùng trên đường HCM nhánh Tây, điểm dừng trên đường lên Chênh Vênh và Tà Puồng."
+  },
+  {
+   "id": "trosie",
+   "name": "Trosie Garden",
+   "short": "Trosie Garden",
+   "cat": "stay",
+   "lat": 16.6436337,
+   "lon": 106.7251385,
+   "desc": "Khu nghỉ, ăn uống, cắm trại ở Km 2 đường Hồ Chí Minh. Lối vào có đoạn đất đá."
+  },
+  {
+   "id": "g_huongphunghome",
+   "name": "Hướng Phùng Homestay",
+   "short": "Hướng Phùng Homestay",
+   "cat": "stay",
+   "lat": 16.732275,
+   "lon": 106.599144,
+   "desc": "Chỗ nghỉ dạng homestay/bungalow, hợp nhóm bạn và gia đình.",
+   "addr": "Hướng Phùng"
+  },
+  {
+   "id": "g_mayfarm",
+   "name": "May Farm",
+   "short": "May Farm",
+   "cat": "stay",
+   "lat": 16.6251202,
+   "lon": 106.7205734,
+   "desc": "Chỗ nghỉ dạng homestay/bungalow, hợp nhóm bạn và gia đình.",
+   "addr": "Tân Lập"
+  },
+  {
+   "id": "g_nammuabungalow",
+   "name": "Năm mùa Bungalows",
+   "short": "Năm mùa Bungalows",
+   "cat": "stay",
+   "lat": 16.7510605,
+   "lon": 106.6055603,
+   "desc": "Chỗ nghỉ dạng homestay/bungalow, hợp nhóm bạn và gia đình.",
+   "addr": "Hướng Phùng"
+  },
+  {
+   "id": "g_hiddenhill",
+   "name": "Hidden Hill",
+   "short": "Hidden Hill",
+   "cat": "stay",
+   "lat": 16.6414879,
+   "lon": 106.7606911,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "0916176682",
+   "addr": "Thôn, Tà Đu, Khe Sanh",
+   "rating": "4,9★ (20)"
+  },
+  {
+   "id": "g_homestaybaongu",
+   "name": "Homestay Bảo Nguyên Xanh",
+   "short": "Homestay Bảo Nguyên…",
+   "cat": "stay",
+   "lat": 16.6635283,
+   "lon": 106.7096515,
+   "desc": "Chỗ nghỉ dạng homestay/bungalow, hợp nhóm bạn và gia đình.",
+   "phone": "0912621728",
+   "addr": "Khe Sanh",
+   "rating": "4,8★ (23)"
+  },
+  {
+   "id": "g_greenhotel",
+   "name": "Green Hotel",
+   "short": "Green Hotel",
+   "cat": "stay",
+   "lat": 16.632882,
+   "lon": 106.740561,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "0914039009",
+   "addr": "36 Lê Duẩn, Khe Sanh",
+   "rating": "4,0★ (337)"
+  },
+  {
+   "id": "g_khachsanthanhd",
+   "name": "Khách sạn Thành Đô",
+   "short": "Khách sạn Thành Đô",
+   "cat": "stay",
+   "lat": 16.630972,
+   "lon": 106.74411,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "0974167234",
+   "addr": "40 Hà Huy Tập, Khe Sanh",
+   "rating": "4,5★ (51)"
+  },
+  {
+   "id": "g_khesanhluxuryh",
+   "name": "Khe Sanh Luxury Hotel",
+   "short": "Khe Sanh Luxury Hotel",
+   "cat": "stay",
+   "lat": 16.6639419,
+   "lon": 106.7105058,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "0971809777",
+   "addr": "Thôn Trằm, Khe Sanh",
+   "rating": "4,5★ (234)"
+  },
+  {
+   "id": "g_khanhphuonglux",
+   "name": "Khánh Phương Luxury Hotel",
+   "short": "Khánh Phương Luxury…",
+   "cat": "stay",
+   "lat": 16.6205607,
+   "lon": 106.7367651,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "02333757777",
+   "addr": "02 Hùng Vương, Khe Sanh",
+   "rating": "3,9★ (259)"
+  },
+  {
+   "id": "g_thehillshotel",
+   "name": "The Hills Hotel",
+   "short": "The Hills Hotel",
+   "cat": "stay",
+   "lat": 16.6325579,
+   "lon": 106.7394137,
+   "desc": "Khách sạn trong trung tâm Khe Sanh, tiện đi chợ, ăn tối và xuất phát sớm đi rừng phong, Tà Cơn.",
+   "phone": "0915015234",
+   "addr": "55 Phan ĐÌnh Phùng, Khe Sanh",
+   "rating": "4,4★ (120)"
+  },
+  {
+   "id": "g_nhahangkhesanh",
+   "name": "Nhà Hàng Khe Sanh Phố Núi",
+   "short": "Nhà Hàng Khe Sanh Ph…",
+   "cat": "food",
+   "lat": 16.6213997,
+   "lon": 106.7283157,
+   "desc": "Quán ăn ở Khe Sanh, hỏi món đặc sản địa phương và đặc sản Lào.",
+   "addr": "236 Lê Duẩn, Khe Sanh",
+   "rating": "4,5★ (15)"
+  },
+  {
+   "id": "g_nhahangbanglan",
+   "name": "Nhà hàng Bằng Lăng Tím",
+   "short": "Nhà hàng Bằng Lăng Tím",
+   "cat": "food",
+   "lat": 16.6208847,
+   "lon": 106.7366506,
+   "desc": "Quán ăn ở Khe Sanh, hỏi món đặc sản địa phương và đặc sản Lào.",
+   "phone": "0983207515",
+   "addr": "14 Hùng Vương, Khe Sanh",
+   "rating": "4,5★ (23)"
+  },
+  {
+   "id": "g_nhahangkhanhph",
+   "name": "Nhà hàng Khánh Phương",
+   "short": "Nhà hàng Khánh Phương",
+   "cat": "food",
+   "lat": 16.6207211,
+   "lon": 106.7367229,
+   "desc": "Quán ăn ở Khe Sanh, hỏi món đặc sản địa phương và đặc sản Lào.",
+   "phone": "02333886666",
+   "addr": "8_12 Hùng Vương, Khe Sanh",
+   "rating": "4,8★ (76)"
+  },
+  {
+   "id": "g_tamscafeanvat",
+   "name": "Tam's Cafe & ăn vặt",
+   "short": "Tam's Cafe & ăn vặt",
+   "cat": "food",
+   "lat": 16.6304387,
+   "lon": 106.7385797,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0983137214",
+   "addr": "32 Lê Lợi, Khe Sanh",
+   "rating": "4,5★ (78)"
+  },
+  {
+   "id": "g_dacsanlaosfood",
+   "name": "Đặc Sản Laos Food",
+   "short": "Đặc Sản Laos Food",
+   "cat": "food",
+   "lat": 16.6260414,
+   "lon": 106.7336265,
+   "desc": "Quán đặc sản Lào ở Khe Sanh, gần cửa khẩu Lao Bảo nên món Lào khá chuẩn.",
+   "phone": "0386628001",
+   "addr": "170 Lê Duẩn, Khe Sanh",
+   "rating": "4,4★ (80)"
+  },
+  {
+   "id": "g_quanlaoletran",
+   "name": "Quán Lào Lệ Trần",
+   "short": "Quán Lào Lệ Trần",
+   "cat": "food",
+   "lat": 16.6267346,
+   "lon": 106.7350461,
+   "desc": "Quán đặc sản Lào ở Khe Sanh, gần cửa khẩu Lao Bảo nên món Lào khá chuẩn.",
+   "phone": "0982644439",
+   "addr": "06 Hàm Nghi, Khe Sanh",
+   "rating": "4,5★ (67)"
+  },
+  {
+   "id": "g_quanhungmen",
+   "name": "Quán Hùng Mến",
+   "short": "Quán Hùng Mến",
+   "cat": "food",
+   "lat": 16.6267195,
+   "lon": 106.7335855,
+   "desc": "Quán ăn ở Khe Sanh, hỏi món đặc sản địa phương và đặc sản Lào.",
+   "phone": "0914125199",
+   "addr": "Khe Sanh",
+   "rating": "4,6★ (30)"
+  },
+  {
+   "id": "g_khesanhcoffeef",
+   "name": "Khe Sanh Coffee & Food",
+   "short": "Khe Sanh Coffee & Food",
+   "cat": "food",
+   "lat": 16.6641468,
+   "lon": 106.7106869,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0988283988",
+   "addr": "Km5 Khe Sanh",
+   "rating": "4,4★ (174)"
+  },
+  {
+   "id": "g_haphuong1coffe",
+   "name": "Hà Phương 1 Coffee",
+   "short": "Hà Phương 1 Coffee",
+   "cat": "food",
+   "lat": 16.6373923,
+   "lon": 106.7292065,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0945555311",
+   "addr": "Khe Sanh",
+   "rating": "4,9★ (11)"
+  },
+  {
+   "id": "g_tiemcaphe1985",
+   "name": "Tiệm cà phê 1985",
+   "short": "Tiệm cà phê 1985",
+   "cat": "food",
+   "lat": 16.6261681,
+   "lon": 106.7349456,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0979312999",
+   "addr": "164 Lê Duẩn, Khe Sanh",
+   "rating": "4,8★ (67)"
+  },
+  {
+   "id": "g_charmcafemored",
+   "name": "Charm Cafe & More (Đoàn Khuê)",
+   "short": "Charm Cafe & More (Đ…",
+   "cat": "food",
+   "lat": 16.6184645,
+   "lon": 106.7272327,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0334810810",
+   "addr": "Đ. Đoàn Khuê, Khe Sanh",
+   "rating": "4,9★ (49)"
+  },
+  {
+   "id": "g_cafemilano",
+   "name": "Cafe MILANO",
+   "short": "Cafe MILANO",
+   "cat": "food",
+   "lat": 16.6291177,
+   "lon": 106.7374056,
+   "desc": "Quán cà phê ở Khe Sanh, thử cà phê Arabica trồng trên đất đỏ bazan Hướng Hóa.",
+   "phone": "0382251215",
+   "addr": "Khe Sanh",
+   "rating": "4,2★ (42)"
+  },
+  {
+   "id": "g_quanchaykhesan",
+   "name": "Quán Chay Khe Sanh",
+   "short": "Quán Chay Khe Sanh",
+   "cat": "food",
+   "lat": 16.6267539,
+   "lon": 106.7350225,
+   "desc": "Quán cơm chay ở trung tâm Khe Sanh.",
+   "phone": "0972141289",
+   "addr": "8 Hàm Nghi, Khe Sanh",
+   "rating": "4,8★ (13)"
+  },
+  {
+   "id": "g_quancomvietnam",
+   "name": "Quán cơm Việt Nam",
+   "short": "Quán cơm Việt Nam",
+   "cat": "food",
+   "lat": 16.6260414,
+   "lon": 106.7336265,
+   "desc": "Quán ăn ở Khe Sanh, hỏi món đặc sản địa phương và đặc sản Lào.",
+   "phone": "0905782501",
+   "addr": "170 Lê Duẩn, Khe Sanh",
+   "rating": "5,0★ (3)"
+  },
+  {
+   "id": "g_bunboohong",
+   "name": "Bún Bò O Hồng",
+   "short": "Bún Bò O Hồng",
+   "cat": "food",
+   "lat": 16.6297727,
+   "lon": 106.7357226,
+   "desc": "Quán bún bò sáng ở trung tâm Khe Sanh, đi sớm trước khi lên rừng phong.",
+   "phone": "0348995505",
+   "addr": "128 Hùng Vương, Khe Sanh"
+  }
+ ],
+ "RULES": [
+  [
+   "01",
+   "Áo phao suốt hành trình",
+   "Mặc và cài khóa áo phao từ lúc bước xuống bến tới khi lên bờ, kể cả người biết bơi.",
+   true
+  ],
+  [
+   "02",
+   "Thuyền có người lái địa phương",
+   "Không tự chèo hay mượn thuyền. Không chở quá số người cho phép, ngồi yên khi thuyền chạy.",
+   true
+  ],
+  [
+   "03",
+   "Không bơi, không lội ra gốc phong",
+   "Lòng hồ sâu, đáy nhiều thân cây chìm. Chụp ảnh từ thuyền hoặc từ bờ.",
+   true
+  ],
+  [
+   "04",
+   "Mực nước thay đổi",
+   "Mực nước phụ thuộc mùa và lịch vận hành thủy điện. Hỏi người lái thuyền trước khi ra cồn hoặc cắm trại sát mép nước.",
+   false
+  ],
+  [
+   "05",
+   "Không đi khi mưa giông",
+   "Gió giật trên mặt hồ rộng rất nguy hiểm. Đường đất đỏ xuống bến lầy và trơn sau mưa.",
+   true
+  ],
+  [
+   "06",
+   "Trekking cần hướng dẫn viên",
+   "Cung 14 km theo lối mòn tuần tra cũ, có dốc, suối, đá rêu, không có biển chỉ dẫn. Không tách đoàn.",
+   false
+  ],
+  [
+   "07",
+   "Đi đúng lối mòn",
+   "Quảng Trị còn vật liệu nổ sót lại sau chiến tranh. Không đào bới, không nhặt vật lạ, không đi vào lối lạ.",
+   true
+  ],
+  [
+   "08",
+   "Vùng biên giới",
+   "Hướng Phùng là xã biên giới. Mang CCCD, hỏi đơn vị tour về khai báo khi cắm trại qua đêm. Mang rác ra khỏi rừng.",
+   false
+  ]
+ ],
+ "MONTHS": [
+  {
+   "m": "T9",
+   "mix": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "note": "Rừng còn xanh. Hợp đi thuyền, cắm trại và săn mây."
+  },
+  {
+   "m": "T10",
+   "mix": [
+    0.8,
+    0.17,
+    0.03,
+    0,
+    0
+   ],
+   "note": "Bây giờ: lá ngả vàng lác đác, còn sớm để ngắm đỏ."
+  },
+  {
+   "m": "T11",
+   "mix": [
+    0.45,
+    0.35,
+    0.17,
+    0.03,
+    0
+   ],
+   "note": "Vàng và cam rõ dần ven hồ."
+  },
+  {
+   "m": "T12",
+   "mix": [
+    0.08,
+    0.14,
+    0.3,
+    0.46,
+    0.02
+   ],
+   "note": "Đỏ đậm nhất từ giữa tháng. Đặt thuyền và tour sớm."
+  },
+  {
+   "m": "T1",
+   "mix": [
+    0.05,
+    0.08,
+    0.3,
+    0.37,
+    0.2
+   ],
+   "note": "Đỏ cam đầu tháng, sau đó lá rụng dần."
+  },
+  {
+   "m": "T2",
+   "mix": [
+    0.25,
+    0.05,
+    0.05,
+    0.05,
+    0.6
+   ],
+   "note": "Cây trơ cành trên mặt nước, lộc non bắt đầu nhú."
+  }
+ ],
+ "PRICE": {
+  "tour1": {
+   "label": "1 ngày",
+   "from": "1.200.000đ",
+   "unit": "/người"
+  },
+  "tour2": {
+   "label": "2N1Đ",
+   "from": "2.900.000đ",
+   "unit": "/người"
+  },
+  "boat": {
+   "from": "500.000đ",
+   "unit": "/chuyến",
+   "note": "4–8 người, 60–90 phút"
+  },
+  "guide": {
+   "from": "600.000đ",
+   "unit": "/ngày/đoàn",
+   "note": "Trekking vòng hồ, săn mây"
+  },
+  "photo": {
+   "from": "1.500.000đ",
+   "unit": "/buổi",
+   "note": "2–3 giờ, ~30 ảnh chỉnh màu"
+  },
+  "car": {
+   "from": "900.000đ",
+   "unit": "/chiều",
+   "note": "Xe 4 chỗ Đông Hà ⇄ Khe Sanh · xe máy từ 150.000đ/ngày"
+  },
+  "stay": {
+   "from": "300.000đ",
+   "unit": "/đêm",
+   "note": "Homestay; khách sạn trung tâm từ ~350.000đ"
+  },
+  "contact": {
+   "text": "Tư vấn miễn phí"
+  }
+ },
+ "STATUS": {
+  "date": "28/10/2026",
+  "month": 1,
+  "pct": 20,
+  "short": "Lá ngả vàng ~20%",
+  "text": "Lá ngả vàng lác đác ven hồ, chưa đỏ. Dự kiến đỏ đẹp nhất khoảng 15/12 – 5/1.",
+  "best": "15/12 – 5/1"
+ },
+ "CHIPS": {
+  "tour": [
+   "Tour 1 ngày",
+   "Tour 2N1Đ",
+   "Cuối tuần này",
+   "2 người",
+   "Nhóm 4–6 người",
+   "Cần xe đón Đông Hà/Huế"
+  ],
+  "boat": [
+   "Sáng sớm",
+   "Buổi chiều",
+   "2–4 người",
+   "5–8 người",
+   "Có trẻ em"
+  ],
+  "guide": [
+   "Trekking vòng hồ",
+   "Săn mây Cu Vơ",
+   "Leo Voi Mẹp",
+   "Cắm trại qua đêm"
+  ],
+  "photo": [
+   "Cá nhân",
+   "Cặp đôi",
+   "Nhóm bạn",
+   "Gia đình",
+   "Có flycam"
+  ],
+  "car": [
+   "Từ Đông Hà",
+   "Từ Huế",
+   "Từ Đà Nẵng",
+   "Xe 7 chỗ",
+   "Thuê xe máy"
+  ],
+  "stay": [
+   "1 đêm",
+   "2 đêm",
+   "Homestay",
+   "Khách sạn",
+   "Cắm trại ven hồ"
+  ],
+  "contact": [
+   "Hỏi tình trạng lá",
+   "Hỏi mực nước hồ",
+   "Ghép đoàn cuối tuần"
+  ]
+ },
+ "SERVICES": [
+  {
+   "id": "tour",
+   "label": "Đặt tour",
+   "hot": true,
+   "h": "Tour rừng phong hương",
+   "p": "Tour 1 ngày hoặc 2 ngày 1 đêm từ Khe Sanh: thuyền ra rừng phong ngập nước, săn mây Cu Vơ, cà phê đồi và di tích Tà Cơn. Đẹp nhất giữa tháng 12 đến đầu tháng 1.",
+   "inc": [
+    "Thuyền máy có người lái, áo phao cho cả đoàn",
+    "Hướng dẫn viên bản địa Vân Kiều – Pa Kô",
+    "Ăn trưa đặc sản, nước uống, bảo hiểm du lịch",
+    "Tùy chọn: xe đưa đón Đông Hà, Huế, Đà Nẵng"
+   ]
+  },
+  {
+   "id": "boat",
+   "label": "Thuê thuyền",
+   "h": "Thuê thuyền ra rừng phong",
+   "p": "Thuyền máy của người dân từ bến Km 13, chở 4–8 người mỗi chuyến, vòng qua nhánh hồ tây bắc tới các gốc phong ngập nước, khoảng 60–90 phút.",
+   "inc": [
+    "Giá tính theo chuyến, thỏa thuận trước khi lên thuyền",
+    "Có áo phao; trẻ em và người không biết bơi vẫn đi được",
+    "Tránh ngày mưa giông, gió lớn trên mặt hồ",
+    "Hẹn giờ trước để chủ thuyền chờ sẵn ở bến"
+   ]
+  },
+  {
+   "id": "guide",
+   "label": "Thuê HDV",
+   "h": "Hướng dẫn viên bản địa",
+   "p": "Người dẫn đường quen lối mòn quanh hồ, cung trekking 14 km, điểm săn mây và chuyện kể về Khe Sanh – Đường 9.",
+   "inc": [
+    "Dẫn trekking vòng hồ, leo Cu Vơ, lên Voi Mẹp nhiều ngày",
+    "Hỗ trợ khai báo khi cắm trại qua đêm ở xã biên giới",
+    "Nói tiếng Việt; một số hướng dẫn viên nói tiếng Anh",
+    "Giá theo ngày, theo nhóm"
+   ]
+  },
+  {
+   "id": "photo",
+   "label": "Chụp hình",
+   "h": "Chụp ảnh & quay flycam",
+   "p": "Thợ ảnh địa phương chụp bộ ảnh mùa lá phong, săn mây sáng sớm, điện gió và hồ Rào Quán; có flycam cho ảnh toàn cảnh rừng phong trên mặt nước.",
+   "inc": [
+    "Gói cá nhân, cặp đôi, nhóm bạn, gia đình",
+    "Giao ảnh đã chỉnh trong 3–5 ngày",
+    "Thuê áo dài, trang phục Vân Kiều theo yêu cầu",
+    "Flycam chỉ bay ngoài khu vực cấm, đúng quy định biên giới"
+   ]
+  },
+  {
+   "id": "car",
+   "label": "Đặt xe",
+   "h": "Xe đưa đón & xe máy",
+   "p": "Xe 4–16 chỗ từ Đông Hà (~65 km), Huế (~150 km), Đà Nẵng (~250 km) lên Khe Sanh; xe máy, xe bán tải gầm cao cho đoạn đường đất xuống bến thuyền.",
+   "inc": [
+    "Xe 4, 7, 16 chỗ có tài xế",
+    "Thuê xe máy theo ngày tại Khe Sanh",
+    "Xe gầm cao cho Cu Vơ, bến Km 13, đồi điện gió",
+    "Báo điểm đón và giờ khởi hành khi đặt"
+   ]
+  },
+  {
+   "id": "stay",
+   "label": "Lưu trú",
+   "h": "Homestay, farmstay, cắm trại",
+   "p": "Nghỉ ở farmstay, glamping ven QL9 hoặc homestay cộng đồng Chênh Vênh; lều trại ven hồ Rào Quán cho đêm ngắm sao và săn mây sáng sớm.",
+   "inc": [
+    "Giữ phòng sớm mùa lá đỏ (T12–T1)",
+    "Lều, túi ngủ, bếp dã ngoại cho nhóm cắm trại",
+    "Homestay Vân Kiều: cơm lam, rượu cần, văn nghệ bản",
+    "Đêm trên hồ lạnh, mang áo ấm"
+   ]
+  },
+  {
+   "id": "contact",
+   "label": "Liên hệ",
+   "h": "Liên hệ Mùa Phong Khe Sanh",
+   "p": "Hỏi nhanh về mực nước hồ, tình trạng lá, thời tiết hay ghép đoàn. Để lại số, chúng tôi gọi lại trong ngày.",
+   "inc": [
+    "Tư vấn miễn phí lịch trình 1–3 ngày",
+    "Cập nhật tình trạng lá phong theo tuần",
+    "Ghép đoàn cuối tuần mùa lá đỏ"
+   ]
+  }
+ ],
+ "ITINS": [
+  {
+   "name": "1 ngày",
+   "title": "1 ngày: mây Cu Vơ · thuyền vào rừng phong · Tà Cơn",
+   "price": {
+    "label": "1 ngày",
+    "from": "1.200.000đ",
+    "unit": "/người"
+   },
+   "chip": "Tour 1 ngày",
+   "steps": [
+    [
+     "05:30",
+     "cuvo",
+     "Săn mây, đón bình minh trên đỉnh Cu Vơ"
+    ],
+    [
+     "07:00",
+     "g_bunboohong",
+     "Ăn sáng bún bò ở trung tâm Khe Sanh"
+    ],
+    [
+     "08:15",
+     "caycodon",
+     "Dừng chụp ảnh cây cô đơn bên hồ"
+    ],
+    [
+     "08:45",
+     "ben",
+     "Mặc áo phao, lên thuyền ở bến Km 13"
+    ],
+    [
+     "09:00",
+     "phong",
+     "Thuyền len giữa rừng phong ngập nước, 60–90 phút"
+    ],
+    [
+     "11:30",
+     "g_khesanhcoffeef",
+     "Cà phê Khe Sanh nhìn ra đồi"
+    ],
+    [
+     "12:30",
+     "g_quanlaoletran",
+     "Ăn trưa đặc sản Lào"
+    ],
+    [
+     "14:30",
+     "tacon",
+     "Di tích sân bay Tà Cơn"
+    ],
+    [
+     "16:30",
+     "santan",
+     "Hoàng hôn giữa các tua-bin điện gió"
+    ]
+   ]
+  },
+  {
+   "name": "2 ngày 1 đêm",
+   "title": "2N1Đ: rừng phong · Chênh Vênh · thác Tà Puồng",
+   "price": {
+    "label": "2N1Đ",
+    "from": "2.900.000đ",
+    "unit": "/người"
+   },
+   "chip": "Tour 2N1Đ",
+   "steps": [
+    [
+     "Ngày 1"
+    ],
+    [
+     "08:00",
+     "khesanh",
+     "Tập trung ở trung tâm Khe Sanh"
+    ],
+    [
+     "08:30",
+     "tacon",
+     "Tham quan sân bay Tà Cơn"
+    ],
+    [
+     "09:45",
+     "ben",
+     "Lên thuyền ở bến Km 13"
+    ],
+    [
+     "10:00",
+     "phong",
+     "Thuyền vào rừng phong ngập nước"
+    ],
+    [
+     "12:30",
+     "huongphung",
+     "Ăn trưa ở trung tâm xã Hướng Phùng"
+    ],
+    [
+     "14:30",
+     "chenhvenh",
+     "Bản Chênh Vênh, làng du lịch cộng đồng"
+    ],
+    [
+     "15:30",
+     "thaccv",
+     "Thác Chênh Vênh"
+    ],
+    [
+     "17:30",
+     "g_huongphunghome",
+     "Nhận phòng homestay, cơm tối bản"
+    ],
+    [
+     "Ngày 2"
+    ],
+    [
+     "07:00",
+     "dongtapuong",
+     "Đồng lúa Tà Puồng buổi sáng"
+    ],
+    [
+     "08:00",
+     "tapuong",
+     "Đi bộ ~900 m tới thác Tà Puồng"
+    ],
+    [
+     "12:00",
+     "g_dacsanlaosfood",
+     "Ăn trưa ở Khe Sanh"
+    ],
+    [
+     "14:00",
+     "langvay",
+     "Di tích căn cứ Làng Vây"
+    ],
+    [
+     "15:30",
+     "laobao",
+     "Di tích nhà tù Lao Bảo"
+    ],
+    [
+     "17:00",
+     "homi",
+     "Cà phê hoàng hôn ven QL9"
+    ]
+   ]
+  }
+ ],
+ "ICO": {
+  "tour": "<svg viewBox=\"0 0 20 20\"><path d=\"M5 18V3M5 3h10l-2.5 3.5L15 10H5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "boat": "<svg viewBox=\"0 0 20 20\"><path d=\"M3 13h14l-2.5 4h-9zM10 3v10M10 3l5 7H10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>",
+  "guide": "<svg viewBox=\"0 0 20 20\"><circle cx=\"10\" cy=\"6\" r=\"3.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><path d=\"M3.5 17.5a6.5 6.5 0 0 1 13 0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>",
+  "photo": "<svg viewBox=\"0 0 20 20\"><path d=\"M3 6.5h3l1.5-2h5l1.5 2h3v10H3z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><circle cx=\"10\" cy=\"11\" r=\"3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/></svg>",
+  "car": "<svg viewBox=\"0 0 20 20\"><path d=\"M3 11l2-5h10l2 5v5H3z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><path d=\"M3 11h14\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"6.5\" cy=\"13.5\" r=\"1.1\" fill=\"currentColor\"/><circle cx=\"13.5\" cy=\"13.5\" r=\"1.1\" fill=\"currentColor\"/></svg>",
+  "stay": "<svg viewBox=\"0 0 20 20\"><path d=\"M3 16V8M3 12h14v4M3 12V9.5h7V12M17 16v-4a2 2 0 0 0-2-2h-5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"6\" cy=\"9\" r=\"1.3\" fill=\"currentColor\"/></svg>",
+  "contact": "<svg viewBox=\"0 0 20 20\"><path d=\"M3 4h14v9H8l-4 3.5V13H3z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><path d=\"M6.5 7.5h7M6.5 10h4\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>",
+  "route": "<svg viewBox=\"0 0 20 20\"><circle cx=\"5\" cy=\"5\" r=\"2.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><circle cx=\"15\" cy=\"15\" r=\"2.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"/><path d=\"M7 5h5a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>",
+  "more": "<svg viewBox=\"0 0 20 20\"><path d=\"M10 4v12M4 10h12\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"round\"/></svg>"
+ },
+ "SHORT": {
+  "tour": "Tour",
+  "boat": "Thuyền",
+  "guide": "HDV",
+  "photo": "Ảnh",
+  "car": "Xe",
+  "stay": "Nghỉ",
+  "contact": "Nhắn"
+ }
+}

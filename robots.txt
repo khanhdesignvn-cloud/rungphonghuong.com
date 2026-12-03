@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rungphonghuong.com/sitemap.xml

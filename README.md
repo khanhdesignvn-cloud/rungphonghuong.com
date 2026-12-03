@@ -1,8 +1,15 @@
-# Mùa Phong Khe Sanh · rungphonghuong.com
-Sa bàn 3D rừng phong hương hồ Rào Quán (Khe Sanh, Quảng Trị) cho người trẻ khám phá: địa hình SRTM, đường và hồ từ OpenStreetMap, điểm đến đối chiếu Google Maps, trình chiếu, lưu ý an toàn và các nút dịch vụ (đặt tour, thuê thuyền, HDV, chụp hình, đặt xe, lưu trú, liên hệ).
+# Rừng phong hương · Ào ào lá đỏ · rungphonghuong.com
 
-- `index.html` – trang hoàn chỉnh, tĩnh, không cần máy chủ (GitHub Pages).
-- `tools/sa-ban-template.html` – giao diện và logic; `tools/data/` – dữ liệu; `python3 tools/build.py` dựng lại `index.html`.
-- Sửa liên hệ nhận yêu cầu: hằng `CONTACT` trong phần `DỊCH VỤ` của template.
+Trang thông tin du lịch rừng phong hương hồ Rào Quán (Khe Sanh, Quảng Trị), khung nội dung theo ubo.vn: sa bàn 3D, tin tức báo chí tự quét, trải nghiệm, hành trình, điểm đến (số điện thoại, Google Maps), dịch vụ và giá, an toàn, hỏi đáp, liên hệ.
 
-Dữ liệu: SRTM qua AWS Terrain Tiles; © OpenStreetMap contributors (ODbL). Chữ: SVN Branding. Thư viện: three.js, d3-contour (CDN jsdelivr).
+| Đường dẫn | Nội dung |
+|---|---|
+| `index.html` | Trang chủ, một file tĩnh (GitHub Pages). Dựng bằng `python3 tools/build_site.py` |
+| `sa-ban/index.html` | Sa bàn 3D, nhúng ở trang chủ bằng iframe; chạy riêng tại `/sa-ban/`. Dựng bằng `python3 tools/build.py` |
+| `data/press.json` | Danh sách bài báo, tự cập nhật 6 giờ/lần bởi `.github/workflows/press.yml` + `tools/press_scan.py` |
+| `tools/site-template.html` | Giao diện và nội dung trang chủ; dữ liệu điểm đến, giá, lịch trình ở `tools/data/site.json` |
+| `tools/sa-ban-template.html` | Giao diện và logic sa bàn; dữ liệu ở `tools/data/` |
+| `brand/` | Logo Tháp phong |
+
+Sửa giá: `PRICE` trong `tools/data/site.json` (và hằng `PRICE` trong sa bàn). Sửa tình trạng lá: `STATUS`.
+Dữ liệu: SRTM (AWS Terrain Tiles); © OpenStreetMap contributors (ODbL). Chữ: SVN Branding. Thư viện: three.js, d3-contour (CDN jsdelivr).
