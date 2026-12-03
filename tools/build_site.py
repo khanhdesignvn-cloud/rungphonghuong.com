@@ -15,6 +15,8 @@ icon_light = icon.replace('#15584F', '#F6E7C9')
 e = html.escape
 POI = {p['id']: p for p in D['POIS']}
 CAT = D['CAT']; STATUS = D['STATUS']
+import datetime as _dt
+STATUS = dict(STATUS, **json.load(open(f'{ROOT}/data/status.json', encoding='utf-8')))
 
 def gm(p): return f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lon']}"
 def dirs(p): return f"https://www.google.com/maps/dir/?api=1&destination={p['lat']},{p['lon']}&travelmode=driving"
@@ -76,9 +78,10 @@ GAL = [('toan-canh-ho', 'g1', 'Rừng phong ven hồ, nhìn từ trên cao'), ('
        ('loi-mon-rung', 'g3', 'Lối mòn đất đỏ xuyên rừng'), ('dong-nuoc-la-do', 'g4', 'Dòng nước và những tán phong đổi màu')]
 gallery = ''.join(f'<figure class="{c}" data-full="assets/photos/{n}.jpg"><img src="assets/photos/{n}-s.jpg" srcset="assets/photos/{n}-s.jpg 720w, assets/photos/{n}.jpg 1600w" sizes="(max-width:760px) 50vw, 60vw" alt="{e(t)}" loading="lazy"><figcaption>{e(t)}</figcaption></figure>' for n, c, t in GAL)
 def art(a, big=False, idx=0):
-    img = f'<img src="{e(a["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nf\')">' if a.get('image') else ''
-    nf = '' if a.get('image') else ' nf'
-    by = ' · '.join(x for x in [a.get('author'), a.get('outlet')] if x)
+    im = a.get('thumb') or a.get('image')
+    img = f'<img src="{e(im)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nf\')">' if im else ''
+    nf = '' if im else ' nf'
+    by = ' · '.join(x for x in [a.get('author') if a.get('author') != a.get('outlet') else None, a.get('outlet')] if x)
     return (f'<a class="art{" big" if big else ""}" href="{e(a["url"])}" target="_blank" rel="noopener">'
             f'<span class="th{nf}" style="background-image:url(assets/photos/{PH[idx % len(PH)]}-s.jpg)">{img}<span class="src">{e(a.get("outlet",""))}</span></span>'
             f'<span class="bd"><time datetime="{a.get("date","")}">{fmt_date(a.get("date",""))}</time><b>{e(a["title"])}</b>'
@@ -151,10 +154,23 @@ KB = [
  {'q': 'Tin báo chí mới nhất?', 'k': ['bao chi','tin tuc','bao ','tin moi','moi nhat','bai viet','tuoi tre','vnexpress','dan tri','tien phong','nhan dan'], 'a': 'Trang tự quét báo chính thống mỗi 6 giờ và liệt kê ở mục ' + LINK('#tin-tuc', 'Tin tức báo chí') + ', kèm liên kết bài gốc.'},
  {'k': ['gia','bao nhieu tien','ve ','tour','dat ','mua','lien he','so dien thoai','sdt','zalo','hotline'], 'a': 'Trang này chỉ cung cấp thông tin và chỉ đường, không bán tour, không báo giá và không nhận liên hệ đặt dịch vụ. Hãy xem tin báo chí và thông báo của chính quyền địa phương.'},
  {'k': ['ho rao quan','rao quan','ho thuy dien','dap'], 'a': 'Hồ thủy điện Rào Quán rộng khoảng 6,9 km², cao khoảng 480 m, nằm ở Hướng Phùng và Khe Sanh. Xem ' + LINK('#top', 'sa bàn 3D') + ' và ' + LINK('#vi-tri', 'chỉ đường') + '.'},
+ {'q': 'Cần mang gì?', 'k': ['mang gi','chuan bi','mac gi','giay','ao mua','thu gi','do dung','can gi'], 'a': 'Giày bám tốt, áo mưa mỏng, nước và đồ ăn nhẹ, kem chống muỗi, pin dự phòng. Sương và mưa làm đường đất đỏ trơn; không mang theo đồ có thể rơi xuống nước. Xem ' + LINK('#an-toan', 'lưu ý an toàn') + '.'},
+ {'k': ['flycam','drone','bay may'], 'a': 'Flycam chỉ nên bay ngoài khu vực cấm và đúng quy định vùng biên giới; hãy hỏi chính quyền xã trước khi bay. Khu rừng thuộc phạm vi quản lý của Ban Quản lý rừng phòng hộ Hướng Hóa – Đakrông.'},
+ {'k': ['ban do','map osm','diem tren ban do'], 'a': 'Bản đồ ở mục ' + LINK('#vi-tri', 'Chỉ đường') + ' có các điểm theo nhóm; bấm một điểm để mở Google Maps hoặc chỉ đường.'},
+ {'k': ['tre em','tre nho','nguoi gia','em be','con nho'], 'a': 'Cung trekking quanh hồ khoảng 14 km, khá dài và trơn; trẻ nhỏ và người lớn tuổi nên chọn điểm ngắm gần bến, luôn mặc áo phao khi lên thuyền (khi thuyền được phép chạy).'},
+ {'k': ['tieng anh','english','en '], 'a': 'English page: ' + LINK('en/', 'rungphonghuong.com/en') + '.'},
+ {'k': ['ban quyen','go bai','sai thong tin','bao loi','loi'], 'a': 'Xem ' + LINK('gioi-thieu/', 'Giới thiệu & quy chế biên tập') + ' để biết cách báo lỗi, yêu cầu ghi nguồn hoặc gỡ nội dung.'},
  {'k': ['xanh map','xanhmap'], 'a': 'Các điểm liên kết từ Xanh Map ở mục ' + LINK('#xanhmap', 'Xanh Map') + ' hoặc mở ' + LINK('https://xanhmap.vn/ban-do', 'xanhmap.vn/ban-do') + '.'},
 ]
 kb_js = json.dumps(KB, ensure_ascii=False)
 sched = STATUS['best']
+_d = _dt.date.fromisoformat(STATUS['date']); _age = (_dt.date.today() - _d).days
+stale = _age > 14
+leaf_rep = {'__LEAFCLS__': 'stale' if stale else '', '__LEAFSHORT__': e(STATUS['short']), '__LEAFPCT__': str(STATUS['pct']), '__LEAFTEXT__': e(STATUS['text']),
+  '__LEAFDATE__': _d.strftime('%d/%m/%Y'), '__LEAFSRC__': e(STATUS['source']),
+  '__LEAFSTALE__': ('Đã hơn 2 tuần chưa có cập nhật mới, tình trạng thực tế có thể khác; hãy đối chiếu tin báo chí bên dưới.' if stale else '')}
+MP = [[p['id'], p['name'], p['short'], p['lat'], p['lon'], p['cat'], 1 if p['id'] in ('phong','ben','ho') else 0] for p in D['POIS']]
+mfilt = '<button type="button" class="on" data-c="all">Tất cả</button>' + ''.join(f'<button type="button" data-c="{c}"><i style="background:{CAT[c]["color"]}"></i>{e(CAT[c]["label"])}</button>' for c in cats)
 out = (tpl.replace('__FONTS__', fonts).replace('__ICON__', icon).replace('__ICON_L__', icon_light)
  .replace('__CHIPS__', chips).replace('__POIS__', poi_html).replace('__ROUTES__', routes_html).replace('__DESTS__', dests_html).replace('__XANH__', xanh_html).replace('__REST__', rest_html).replace('__KB__', kb_js)
  .replace('__ITIN_TABS__', ''.join(itin_tabs)).replace('__ITIN_PANELS__', ''.join(itin_panels))
@@ -163,5 +179,7 @@ out = (tpl.replace('__FONTS__', fonts).replace('__ICON__', icon).replace('__ICON
  .replace('__MOODS_BTN__', moods_btn).replace('__MOODS__', moods_js)
  .replace('__BEST__', sched).replace('__NPOI__', str(len(D['POIS'])))
  .replace('__NPRESS__', str(len(items))))
+for k, v in leaf_rep.items(): out = out.replace(k, v)
+out = out.replace('__MFILT__', mfilt).replace('__MP__', json.dumps(MP, ensure_ascii=False)).replace('__CATC__', json.dumps({c: CAT[c]['color'] for c in cats}))
 open(f'{ROOT}/index.html', 'w', encoding='utf-8').write(out)
 print('index.html', len(out), 'bytes;', len(cards), 'điểm;', len(items), 'bài báo')

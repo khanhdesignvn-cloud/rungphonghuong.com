@@ -111,6 +111,26 @@ def enrich(a):
         if m: a['date'] = f'{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}'
     return a
 
+def make_thumb(a):
+    """Tải ảnh bìa về assets/press/<hash>.jpg (rộng 640) để không phụ thuộc toà soạn."""
+    img = a.get('image')
+    if not img or a.get('thumb'): return
+    try:
+        import hashlib, io, os
+        from PIL import Image
+        name = hashlib.sha1(a['url'].encode()).hexdigest()[:12] + '.jpg'
+        path = os.path.join(ROOT, 'assets', 'press', name)
+        if not os.path.exists(path):
+            raw, _ = get(img, 25)
+            im = Image.open(io.BytesIO(raw)).convert('RGB')
+            if im.width < 200: return
+            im.thumbnail((640, 640 * 10))
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            im.save(path, 'JPEG', quality=78, optimize=True, progressive=True)
+        a['thumb'] = 'assets/press/' + name
+    except Exception as e:
+        log('thumb lỗi', a.get('url'), e)
+
 def clean_author(au):
     if not au: return None
     au = au.strip()
@@ -156,9 +176,11 @@ def main():
         if len(a['title']) < 25 or re.search(r'/tag/|/video/[a-z-]{0,12}\.html$', a['url']) or re.search(r'tin mới nhất về|tin tức mới nhất|chủ đề', a['title'], re.I): skip['title']+=1; continue
         if not f['seed'] and not MUST.search(a['title'] + ' ' + a.get('_desc','')): skip['title']+=1; continue
         a.pop('_desc', None)
+        make_thumb(a)
         items[a['url']] = a; seen_titles.add(key); added += 1
         log('mới:', a['date'], a['outlet'], a['title'])
         time.sleep(1)
+    for it in items.values(): make_thumb(it)
     lst = sorted(items.values(), key=lambda x: (x.get('date') or '0000', x.get('added') or '0000'), reverse=True)
     data = {'updated': dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec='minutes'), 'items': lst}
     json.dump(data, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

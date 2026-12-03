@@ -13,3 +13,8 @@ Trang thông tin du lịch rừng phong hương hồ Rào Quán (Khe Sanh, Quả
 
 Sửa giá: `PRICE` trong `tools/data/site.json` (và hằng `PRICE` trong sa bàn). Sửa tình trạng lá: `STATUS`.
 Dữ liệu: SRTM (AWS Terrain Tiles); © OpenStreetMap contributors (ODbL). Chữ: SVN Branding. Thư viện: three.js, d3-contour (CDN jsdelivr).
+
+## Trang con và quy trình dựng
+- `python3 tools/build_site.py` dựng `index.html`; `python3 tools/build_pages.py` dựng `tin-tuc/`, `gioi-thieu/`, `en/`, `feed.xml`, `sitemap.xml`.
+- `data/status.json`: tình trạng lá (sửa tay mỗi tuần: date, pct, short, text, source). Quá 14 ngày trang tự cảnh báo số liệu cũ.
+- `tools/press_scan.py` (workflow `press.yml`, 6 giờ/lần): quét báo, tải ảnh bìa thu nhỏ vào `assets/press/`, rồi dựng lại các trang.

@@ -8,6 +8,9 @@ on:
     paths:
       - '.github/workflows/press.yml'
       - 'tools/press_scan.py'
+      - 'tools/build_pages.py'
+      - 'tools/site-template.html'
+      - 'data/status.json'
 
 permissions:
   contents: write
@@ -20,13 +23,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Cài thư viện ảnh
+        run: pip install pillow
       - name: Quét và cập nhật data/press.json
         run: python tools/press_scan.py
+      - name: Dựng lại trang
+        run: |
+          python tools/build_site.py
+          python tools/build_pages.py
       - name: Đẩy thay đổi
         run: |
           git config user.name "press-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/press.json data/press-scan.log
+          git add data/press.json data/press-scan.log assets/press index.html gioi-thieu tin-tuc en feed.xml sitemap.xml
           if ! git diff --cached --quiet; then
             git commit -m "Cập nhật bài báo mới ($(date -u +'%Y-%m-%d %H:%M' ) UTC)"
             git push
