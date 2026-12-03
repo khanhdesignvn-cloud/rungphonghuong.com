@@ -14,7 +14,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 LOG = []
 def log(*a):
     m=' '.join(str(x) for x in a); print(m); LOG.append(m)
-QUERIES = ['"rừng phong hương"', '"rừng phong" "Khe Sanh"', '"lá phong" "Rào Quán"', '"hồ Rào Quán" phong', '"Hướng Phùng" rừng phong']
+QUERIES = ['"rừng phong hương"', '"rừng phong" "Khe Sanh"', '"lá phong" "Rào Quán"', '"hồ Rào Quán" phong', '"Hướng Phùng" rừng phong', '"rừng phong hương" Quảng Trị', 'thuyền "hồ Rào Quán"', '"rừng phong" Hướng Hóa du lịch', '"phong hương" Khe Sanh', '"Hướng Phùng" thuyền du lịch', '"rừng phong hương" mùa lá đỏ']
 # Bài luôn có mặt (thêm tay)
 SEEDS = []
 # Chỉ nhận toà soạn chính thống

@@ -14,11 +14,12 @@ icon = re.sub(r'width="\d+" height="\d+"', '', icon, 1).replace('<svg ', '<svg a
 icon_light = icon.replace('#15584F', '#F6E7C9')
 e = html.escape
 POI = {p['id']: p for p in D['POIS']}
-CAT = D['CAT']; PRICE = D['PRICE']; STATUS = D['STATUS']
+CAT = D['CAT']; STATUS = D['STATUS']
 
 def gm(p): return f"https://www.google.com/maps/search/?api=1&query={p['lat']},{p['lon']}"
 def dirs(p): return f"https://www.google.com/maps/dir/?api=1&destination={p['lat']},{p['lon']}&travelmode=driving"
 
+XM = {'phong': 'https://xanhmap.vn/dia-diem/rung-phong-huong', 'santan': 'https://xanhmap.vn/dia-diem/san-may-dien-gio'}
 # ---- Điểm đến ----
 ORDER = ['phong', 'water', 'cloud', 'nature', 'history', 'stay', 'food', 'hub']
 cats = [c for c in ORDER if any(p['cat'] == c for p in D['POIS'])]
@@ -28,9 +29,7 @@ cards = []
 for c in cats:
     for p in D['POIS']:
         if p['cat'] != c: continue
-        tel = ''
-        if p.get('phone'):
-            ph = p['phone']; tel = f'<a class="b tel" href="tel:{ph}">Gọi {ph}</a>'
+        tel = f'<a class="b ghost" href="{XM[p["id"]]}" target="_blank" rel="noopener">Xanh Map</a>' if p['id'] in XM else ''
         meta = ' · '.join(x for x in [p.get('addr'), p.get('rating')] if x)
         warn = ''
         if p.get('warn'):
@@ -39,25 +38,6 @@ for c in cats:
 <h3>{e(p['name'])}</h3>{f'<small>{e(meta)}</small>' if meta else ''}<p>{e(p.get('desc',''))}</p>{warn}
 <div class="acts">{tel}<a class="b" href="{gm(p)}" target="_blank" rel="noopener">Google Maps</a><a class="b ghost" href="{dirs(p)}" target="_blank" rel="noopener">Chỉ đường</a></div></article>''')
 poi_html = '\n'.join(cards)
-
-# ---- Dịch vụ ----
-def price_line(sid):
-    if sid == 'tour':
-        return f"Từ <b>{PRICE['tour1']['from']}</b>/người (1 ngày) · <b>{PRICE['tour2']['from']}</b>/người (2N1Đ)"
-    q = PRICE.get(sid)
-    if not q: return ''
-    if q.get('text'): return f"<b>{q['text']}</b>"
-    return f"Từ <b>{q['from']}</b>{q['unit']}" + (f" · {e(q['note'])}" if q.get('note') else '')
-BTN = {'tour': 'Đặt tour', 'boat': 'Hỏi lịch thuyền', 'guide': 'Thuê hướng dẫn viên', 'photo': 'Đặt chụp ảnh', 'car': 'Đặt xe', 'stay': 'Giữ chỗ nghỉ', 'contact': 'Nhắn cho chúng tôi'}
-svc = []
-for s in D['SERVICES']:
-    if s['id'] == 'contact': s = dict(s, h='Hỏi nhanh, tư vấn miễn phí')
-    ic = D['ICO'].get(s['id'], '')
-    svc.append(f'''<article class="svc{' hot' if s.get('hot') else ''}" id="dv-{s['id']}"><div class="ic">{ic}</div><h3>{e(s['h'])}</h3>
-<p>{e(s['p'])}</p><ul>{''.join(f'<li>{e(x)}</li>' for x in s['inc'])}</ul>
-<div class="pr">{price_line(s['id'])}<small>Giá tham khảo, báo chính xác theo ngày đi và số người.</small></div>
-<button type="button" class="btn red" data-svc="{s['id']}">{e(BTN.get(s['id'], 'Liên hệ'))}</button></article>''')
-svc_html = '\n'.join(svc)
 
 # ---- Lịch trình ----
 itin_tabs, itin_panels = [], []
@@ -68,11 +48,11 @@ for k, it in enumerate(D['ITINS']):
         if len(s) == 1:
             rows.append(f'<li class="day">{e(s[0])}</li>'); continue
         p = POI.get(s[1])
-        link = f' <a href="{gm(p)}" target="_blank" rel="noopener">{e(p["short"])} ↗</a>' if p else ''
+        link = f' <a href="{gm(p)}" target="_blank" rel="noopener">{e(p["short"])} ↗</a> <a href="{dirs(p)}" target="_blank" rel="noopener">Chỉ đường ↗</a>' if p else ''
         rows.append(f'<li><time>{e(s[0])}</time><div><b>{e(s[2])}</b>{link}</div></li>')
     itin_panels.append(f'''<div class="itp{" on" if k==0 else ""}" data-k="{k}" role="tabpanel"><div class="ith"><h3>{e(it['title'])}</h3>
-<div class="pr">Từ <b>{it['price']['from']}</b>{it['price']['unit']}</div></div><ol class="steps">{''.join(rows)}</ol>
-<a class="btn red" href="#lien-he" data-pre="{e(it['chip'])}">Đặt lịch này</a></div>''')
+</div><ol class="steps">{''.join(rows)}</ol>
+</div>''')
 
 # ---- Lưu ý ----
 rules = ''.join(f'<div class="rule{" hi" if r[3] else ""}"><span class="n">{r[0]}</span><div><b>{e(r[1])}</b><p>{e(r[2])}</p></div></div>' for r in D['RULES'])
@@ -115,12 +95,12 @@ for a in items:
 
 # ---- FAQ ----
 FAQ = [
- ('Rừng phong hương ở đâu?', 'Quanh hồ thủy điện Rào Quán, thuộc các xã Hướng Phùng và Khe Sanh, tỉnh Quảng Trị, cạnh đường Hồ Chí Minh nhánh Tây. Bến thuyền Km 13 là điểm xuống thuyền ra rừng phong ngập nước. Từ Đông Hà khoảng 65 km, từ Huế khoảng 150 km, từ Đà Nẵng khoảng 250 km.'),
- ('Đi mùa nào lá đỏ đẹp nhất?', 'Lá chuyển vàng, cam rồi đỏ từ tháng 10 đến tháng 1. Đẹp nhất thường khoảng giữa tháng 12 đến đầu tháng 1, mùa lá đẹp chỉ 2–3 tuần. Màu lá thay đổi theo năm và thời tiết, nên nhắn trước để hỏi tình trạng lá.'),
- ('Vào rừng phong bằng cách nào?', 'Bằng thuyền của người dân từ bến Km 13, mỗi chuyến khoảng 30 phút theo báo chí. Ngày 1/12/2026 chính quyền yêu cầu dừng các thuyền tự phát vì chưa đăng ký, cấp phép; xã Hướng Phùng cho thí điểm hoạt động lại từ 4/12 với áo phao đầy đủ và không chở quá số người. Hãy xem mục Thông báo mới nhất và hỏi lại trước khi đi. Cung trekking quanh hồ dài khoảng 14 km, nên đi cùng hướng dẫn viên.'),
- ('Có an toàn không, cần lưu ý gì?', 'Mặc áo phao suốt hành trình, không bơi hay lội ra các gốc phong, không đi khi mưa giông, đi đúng lối mòn vì Quảng Trị còn vật liệu nổ sót lại. Xem đủ 8 lưu ý ở mục An toàn bên dưới.'),
- ('Giá tour và thuê thuyền thế nào?', 'Giá tham khảo: tour 1 ngày từ 1.200.000đ/người, 2N1Đ từ 2.900.000đ/người. Báo chí ghi giá đi thuyền khoảng 100.000đ/người cho chuyến 30 phút; mức giá chưa chính thức nên hãy hỏi rõ giá và số người trước khi xuống bến.'),
- ('Ở đâu, ăn gì quanh đó?', 'Khe Sanh và Hướng Phùng có khách sạn, farmstay, homestay và nhiều quán ăn, cà phê. Mục Điểm đến có số điện thoại và nút chỉ đường cho từng nơi. Mùa lá đỏ phòng hết nhanh, nên giữ chỗ sớm.'),
+ ('Rừng phong hương ở đâu, đi đường nào?', 'Quanh hồ thủy điện Rào Quán, thuộc các xã Hướng Phùng và Khe Sanh, tỉnh Quảng Trị, cạnh đường Hồ Chí Minh nhánh Tây. Bến thuyền Km 13 là điểm ra rừng phong ngập nước. Từ Đông Hà khoảng 65 km, từ Huế khoảng 150 km, từ Đà Nẵng khoảng 250 km. Mục Chỉ đường có nút mở Google Maps dẫn đường.'),
+ ('Đi mùa nào lá đỏ đẹp nhất?', 'Lá chuyển vàng, cam rồi đỏ từ tháng 10 đến tháng 1. Đẹp nhất thường khoảng giữa tháng 12 đến đầu tháng 1, mùa lá đẹp chỉ 2–3 tuần. Màu lá thay đổi theo năm và thời tiết.'),
+ ('Hiện nay thuyền vào rừng phong có chạy không?', 'Theo báo chí: ngày 1/12/2026 công an tỉnh và UBND xã Hướng Phùng yêu cầu dừng các thuyền tự phát vì chưa đăng ký, cấp phép; xã cho thí điểm hoạt động lại từ 4/12 với điều kiện đủ áo phao, phao cứu sinh và không chở quá số người. Xem mục Thông báo mới nhất, kèm liên kết bài gốc.'),
+ ('Có an toàn không, cần lưu ý gì?', 'Mặc áo phao suốt hành trình, không bơi hay lội ra các gốc phong, không đi khi mưa giông, đi đúng lối mòn vì Quảng Trị còn vật liệu nổ sót lại. Xem đủ 8 lưu ý ở mục An toàn.'),
+ ('Trang này có bán tour không?', 'Không. Đây là trang thông tin và chỉ đường, tổng hợp tin báo chí, không bán tour, không báo giá, không thu hoa hồng từ các điểm liệt kê.'),
+ ('Ở đâu, ăn gì quanh đó?', 'Khe Sanh và Hướng Phùng có khách sạn, farmstay, homestay, quán ăn và cà phê. Mục Điểm đến liệt kê từng nơi kèm nút Google Maps và Chỉ đường.'),
 ]
 faq_html = ''.join(f'<details><summary>{e(q)}<i>+</i></summary><p>{e(a)}</p></details>' for q, a in FAQ)
 faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -137,9 +117,46 @@ MOODS = [
 moods_btn = ''.join(f'<button type="button" class="{"on" if i==0 else ""}" data-i="{i}">{e(m[0])}</button>' for i, m in enumerate(MOODS))
 moods_js = json.dumps(MOODS, ensure_ascii=False)
 
+def gdir(dest, origin=None):
+    u = f"https://www.google.com/maps/dir/?api=1&destination={dest}&travelmode=driving"
+    return u + (f"&origin={origin}" if origin else '')
+BEN = f"{POI['ben']['lat']},{POI['ben']['lon']}"
+ROUTES = [('Từ vị trí của bạn', None), ('Từ Đông Hà', 'Đông Hà, Quảng Trị'), ('Từ Huế', 'Huế'), ('Từ Đà Nẵng', 'Đà Nẵng')]
+import urllib.parse as up
+routes_html = ''.join(f'<a class="btn {"red" if i==0 else "line"}" href="{e(gdir(BEN, up.quote(o) if o else None))}" target="_blank" rel="noopener">{e(l)}</a>' for i, (l, o) in enumerate(ROUTES))
+DESTS = ['phong', 'ho', 'caycodon', 'cuvo', 'diengio', 'tacon', 'tuongdai', 'cuakhau']
+dests_html = ''.join(f'<a class="btn line" href="{e(dirs(POI[k]))}" target="_blank" rel="noopener">{e(POI[k]["short"])}</a>' for k in DESTS)
+XANH = [
+ ('Điểm du lịch', 'Rừng Phong Hương', 'Rừng phong khu vực Hướng Phùng, huyện Hướng Hóa. Mùa thay lá, tán rừng chuyển vàng, cam và đỏ.', 'https://xanhmap.vn/dia-diem/rung-phong-huong', 'Rừng phong hương Hướng Phùng Quảng Trị'),
+ ('Điểm du lịch', 'Săn Mây Điện Gió', 'Điểm ngắm mây và điện gió, đi cùng chuyến sáng sớm quanh Hướng Tân.', 'https://xanhmap.vn/dia-diem/san-may-dien-gio', 'Điện gió Hướng Tân Quảng Trị'),
+ ('Điểm du lịch', 'Hồ Huyện', 'Hồ gần Khe Sanh, thuộc xã Khe Sanh, Quảng Trị.', 'https://xanhmap.vn/dia-diem/ho-huyen', 'Hồ Huyện Khe Sanh Quảng Trị'),
+ ('Tham quan, nghỉ dưỡng', 'Ochacha Farm', 'Trang trại ở Đại Thuỷ, Tân Liên, Hướng Hóa.', 'https://xanhmap.vn/dia-diem/ochacha-farm', 'Ochacha farm Tân Liên Hướng Hóa'),
+ ('Tham quan', 'Phương Gia Viên', 'Địa điểm ở Hướng Hiệp, đường Lê Duẩn, Quảng Trị.', 'https://xanhmap.vn/dia-diem/phuong-gia-vien', 'Phương Gia Viên 214 Lê Duẩn Hướng Hiệp Quảng Trị'),
+ ('Tham quan', 'Trosie Garden', 'Vườn tham quan, có giới thiệu trên Xanh Map.', 'https://xanhmap.vn/dia-diem/trosie-garden', 'Trosie Garden Quảng Trị'),
+]
+xanh_html = ''.join(f'<article class="xm"><small>{e(c)}</small><h3><a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a></h3><p>{e(d)}</p><div class="acts"><a class="b" href="{e(u)}" target="_blank" rel="noopener">Xem trên Xanh Map</a><a class="b ghost" href="{e(gdir(up.quote(q)))}" target="_blank" rel="noopener">Chỉ đường</a></div></article>' for c, n, d, u, q in XANH)
+rest_html = ''
+if len(items) > N:
+    rest_html = f'<h3>Tất cả bài viết ({len(items)})</h3>' + ''.join(f'<a href="{e(a["url"])}" target="_blank" rel="noopener"><time>{fmt_date(a.get("date",""))}</time><b>{e(a["title"])}</b><span>{e(a.get("outlet",""))} ↗</span></a>' for a in items[N:])
+def nz(s):
+    import unicodedata
+    return unicodedata.normalize('NFD', s).replace('đ','d').replace('Đ','D').encode('ascii','ignore').decode().lower()
+LINK = lambda h, t: f'<a href="{h}">{t}</a>'
+KB = [
+ {'q': 'Thuyền có chạy không?', 'k': ['thuyen','ghe','do ','cheo','xuong ben','4/12','giay phep','ao phao','phao'], 'a': 'Theo báo chí: ngày 1/12/2026 chính quyền yêu cầu dừng thuyền tự phát vì chưa đăng ký, cấp phép; xã Hướng Phùng cho thí điểm hoạt động lại từ 4/12 với áo phao, phao cứu sinh và không chở quá số người. Xem ' + LINK('#thong-bao', 'Thông báo mới nhất') + ' và bài gốc.'},
+ {'q': 'Khi nào lá đỏ đẹp nhất?', 'k': ['mua nao','khi nao','thang may','la do','la vang','mau la','dep nhat','thoi diem','bao gio','mua la'], 'a': 'Lá chuyển vàng, cam rồi đỏ từ tháng 10 đến tháng 1, đẹp nhất khoảng ' + STATUS['best'] + '. Mùa lá đẹp chỉ 2–3 tuần và đổi theo thời tiết. Xem ' + LINK('#trai-nghiem', 'bảng màu lá theo tháng') + '.'},
+ {'q': 'Đi đường nào tới đó?', 'k': ['o dau','duong di','chi duong','di nhu the nao','huong dan','google map','ban do','cach di','toi dau','dia chi','vi tri','xa bao nhieu','bao xa','cach'], 'a': 'Rừng phong ở hồ Rào Quán, xã Hướng Phùng và Khe Sanh, Quảng Trị; bến thuyền Km 13 là điểm ra rừng. Từ Đông Hà ~65 km, Huế ~150 km, Đà Nẵng ~250 km. Mở mục ' + LINK('#vi-tri', 'Chỉ đường') + ' để Google Maps dẫn đường.'},
+ {'q': 'Có an toàn không?', 'k': ['an toan','nguy hiem','mua giong','bom min','vat lieu no','boi','lan','trekking','di bo','luu y','can than'], 'a': 'Mặc áo phao suốt hành trình, không bơi hay lội ra gốc phong, tránh đi khi mưa giông và đi đúng lối mòn vì còn vật liệu nổ sót lại. Xem ' + LINK('#an-toan', '8 lưu ý an toàn') + '.'},
+ {'q': 'Ở đâu, ăn gì?', 'k': ['o dau nghi','khach san','homestay','farmstay','nghi','luu tru','an gi','quan an','ca phe','cafe','nha hang'], 'a': 'Khe Sanh có khách sạn, farmstay, homestay, quán ăn và cà phê. Xem ' + LINK('#diem-den', 'mục Điểm đến') + ', mỗi nơi có nút Google Maps và Chỉ đường.'},
+ {'q': 'Tin báo chí mới nhất?', 'k': ['bao chi','tin tuc','bao ','tin moi','moi nhat','bai viet','tuoi tre','vnexpress','dan tri','tien phong','nhan dan'], 'a': 'Trang tự quét báo chính thống mỗi 6 giờ và liệt kê ở mục ' + LINK('#tin-tuc', 'Tin tức báo chí') + ', kèm liên kết bài gốc.'},
+ {'k': ['gia','bao nhieu tien','ve ','tour','dat ','mua','lien he','so dien thoai','sdt','zalo','hotline'], 'a': 'Trang này chỉ cung cấp thông tin và chỉ đường, không bán tour, không báo giá và không nhận liên hệ đặt dịch vụ. Hãy xem tin báo chí và thông báo của chính quyền địa phương.'},
+ {'k': ['ho rao quan','rao quan','ho thuy dien','dap'], 'a': 'Hồ thủy điện Rào Quán rộng khoảng 6,9 km², cao khoảng 480 m, nằm ở Hướng Phùng và Khe Sanh. Xem ' + LINK('#top', 'sa bàn 3D') + ' và ' + LINK('#vi-tri', 'chỉ đường') + '.'},
+ {'k': ['xanh map','xanhmap'], 'a': 'Các điểm liên kết từ Xanh Map ở mục ' + LINK('#xanhmap', 'Xanh Map') + ' hoặc mở ' + LINK('https://xanhmap.vn/ban-do', 'xanhmap.vn/ban-do') + '.'},
+]
+kb_js = json.dumps(KB, ensure_ascii=False)
 sched = STATUS['best']
 out = (tpl.replace('__FONTS__', fonts).replace('__ICON__', icon).replace('__ICON_L__', icon_light)
- .replace('__CHIPS__', chips).replace('__POIS__', poi_html).replace('__SVC__', svc_html)
+ .replace('__CHIPS__', chips).replace('__POIS__', poi_html).replace('__ROUTES__', routes_html).replace('__DESTS__', dests_html).replace('__XANH__', xanh_html).replace('__REST__', rest_html).replace('__KB__', kb_js)
  .replace('__ITIN_TABS__', ''.join(itin_tabs)).replace('__ITIN_PANELS__', ''.join(itin_panels))
  .replace('__GALLERY__', gallery).replace('__RULES__', rules).replace('__MONTHS__', months_html).replace('__PRESS__', press_html)
  .replace('__OUTLETS__', ''.join(outlets)).replace('__FAQ__', faq_html).replace('__FAQ_LD__', faq_ld)

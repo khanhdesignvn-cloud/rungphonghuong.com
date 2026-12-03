@@ -302,6 +302,45 @@ footer h4{font-family:var(--display);font-weight:normal;text-transform:uppercase
 footer a{display:block;text-decoration:none;padding:3px 0}
 footer .logo{margin-bottom:12px}
 footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding-top:18px;font-size:12.5px;color:rgba(251,244,227,.55)}
+
+/* chỉ đường, xanh map, tin tức, tin cậy, hỏi đáp */
+.mapwrap{border-radius:22px;overflow:hidden;margin-top:28px;aspect-ratio:16/8;background:#0d3530;border:1px solid rgba(246,231,201,.15)}
+.mapwrap iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:700px){.mapwrap{aspect-ratio:4/5}}
+.route{margin-top:22px}.route .rh{font-size:14px;color:rgba(251,244,227,.8);margin-bottom:10px}.route .rh b{color:var(--vang)}
+.mapbtns{display:flex;flex-wrap:wrap;gap:10px}
+.mapbtns a.btn{padding:11px 18px;font-size:14.5px}
+.xmgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:900px){.xmgrid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.xmgrid{grid-template-columns:1fr}}
+.xm{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.xm small{color:var(--do);letter-spacing:.08em;text-transform:uppercase;font-size:11.5px}
+.xm h3{font-family:var(--display);font-weight:normal;text-transform:uppercase;font-size:20px;margin:0;line-height:1.1}
+.xm h3 a{color:var(--dem);text-decoration:none}.xm p{margin:0;font-size:14px;color:#41524e}
+.xm .acts{margin-top:auto;padding-top:8px}
+.rest{margin-top:22px;border-top:1px solid var(--line)}
+.rest h3{font-family:var(--display);font-weight:normal;text-transform:uppercase;font-size:20px;margin:18px 0 6px}
+.rest a{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--dem)}
+.rest a time{font-size:13px;color:#667a75}.rest a b{font-weight:600;font-size:15px}.rest a span{font-size:13px;color:var(--do);white-space:nowrap}
+@media(max-width:600px){.rest a{grid-template-columns:1fr;gap:2px}}
+.trust{display:grid;grid-template-columns:.8fr 1.4fr;gap:34px;align-items:start}
+@media(max-width:860px){.trust{grid-template-columns:1fr}}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:560px){.tg{grid-template-columns:1fr}}
+.tg div{background:rgba(246,231,201,.07);border:1px solid rgba(246,231,201,.14);border-radius:18px;padding:18px 20px}
+.tg b{display:block;font-family:var(--display);font-weight:normal;text-transform:uppercase;color:var(--vang);font-size:18px;margin-bottom:6px}
+.tg p{margin:0;font-size:14.5px;line-height:1.5;color:rgba(251,244,227,.85)}
+.cbBtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--do);color:#fff;font:inherit;font-weight:600;font-size:14.5px;padding:13px 18px 13px 15px;cursor:pointer;box-shadow:0 10px 28px rgba(10,38,34,.35)}
+.cbBtn.off{display:none}
+.cb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:56;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100dvh - 90px));background:var(--giay);border-radius:22px;box-shadow:0 20px 60px rgba(10,38,34,.4);display:flex;flex-direction:column;overflow:hidden}
+.cb[hidden]{display:none}
+.cbh{background:var(--xanh);color:var(--kem);padding:14px 46px 12px 18px;position:relative}.cbh b{display:block;font-family:var(--display);font-weight:normal;text-transform:uppercase;font-size:18px}.cbh small{font-size:12px;opacity:.8}
+.cbh button{position:absolute;right:10px;top:10px;border:0;background:transparent;color:var(--kem);font-size:18px;cursor:pointer;width:32px;height:32px}
+.cbm{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
+.cbm .m{max-width:88%;padding:10px 13px;border-radius:16px;font-size:14.5px;line-height:1.45}
+.cbm .bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-bottom-left-radius:5px}.cbm .me{background:var(--xanh);color:#fff;align-self:flex-end;border-bottom-right-radius:5px}
+.cbm a{color:var(--do)}
+.cbq{display:flex;gap:6px;overflow-x:auto;padding:4px 12px 8px;flex:none}.cbq button{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:13px;color:var(--dem);cursor:pointer}
+.cbf{display:flex;gap:8px;padding:10px 12px 12px;border-top:1px solid var(--line)}.cbf input{flex:1;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:999px;padding:10px 14px;background:#fff;color:var(--dem)}
+.cbf button{border:0;background:var(--do);color:#fff;border-radius:999px;padding:0 18px;font:inherit;font-weight:600;cursor:pointer}
 </style>
 </head>
 <body>
@@ -312,12 +351,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     <ul class="menu" id="menu">
       <li><a href="#top">Sa bàn 3D</a></li>
       <li><a href="#tin-tuc">Tin tức</a></li>
+      <li><a href="#vi-tri">Chỉ đường</a></li>
       <li><a href="#trai-nghiem">Trải nghiệm</a></li>
-      <li><a href="#hanh-trinh">Hành trình</a></li>
       <li><a href="#diem-den">Điểm đến</a></li>
-      <li><a href="#dich-vu">Dịch vụ</a></li>
       <li><a href="#hoi-dap">Hỏi đáp</a></li>
-      <li class="cta"><a href="#lien-he">Đặt tour</a></li>
+      <li class="cta"><a href="#vi-tri">Chỉ đường</a></li>
     </ul>
     <button class="burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false"><i></i></button>
   </div>
@@ -340,7 +378,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     </div>
     <div class="rv">
       <p class="lead">Rừng phong hương mọc ven và giữa lòng hồ thủy điện Rào Quán, xã Hướng Phùng. Từ tháng 10 đến tháng 1, lá chuyển vàng, cam rồi đỏ, phản chiếu xuống mặt hồ. Sa bàn phía trên dựng từ dữ liệu địa hình thật; bấm Trình chiếu để xem toàn bộ hành trình trong một phút.</p>
-      <div class="actions"><a class="btn red" href="#lien-he">Đặt tour mùa lá đỏ</a><a class="btn line" href="sa-ban/">Mở sa bàn toàn màn hình ↗</a></div>
+      <div class="actions"><a class="btn red" href="#vi-tri">Chỉ đường Google Maps</a><a class="btn line" href="#tin-tuc">Đọc tin mới nhất</a><a class="btn line" href="sa-ban/">Sa bàn toàn màn hình ↗</a></div>
     </div>
   </div>
 </section>
@@ -370,11 +408,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
       <div>
         <div class="eyebrow">Tin tức &amp; báo chí</div>
         <h2 class="h2">Báo chí viết<br>về rừng phong.</h2>
-        <p class="lead">Tổng hợp các bài đã đăng trên báo chính thống về rừng phong hương Khe Sanh. Bấm vào từng bài để đọc bản gốc tại toà soạn. Danh sách tự cập nhật mỗi vài giờ.</p>
+        <p class="lead">Tổng hợp các bài đã đăng trên báo chính thống về rừng phong hương Khe Sanh. Bấm vào từng bài để đọc bản gốc tại toà soạn. Danh sách tự quét báo chí và cập nhật mỗi vài giờ.</p>
       </div>
     </div>
     <div class="outlets rv" id="outlets">__OUTLETS__</div>
     <div class="articles" id="articles">__PRESS__</div>
+    <div class="rest rv" id="rest">__REST__</div>
     <p class="note rv">Rừng phong hương là tên gọi chung của các cánh rừng phong ở Hướng Phùng và Khe Sanh. Bài báo thuộc bản quyền của từng toà soạn; trang này chỉ tổng hợp tiêu đề, ảnh bìa và đường dẫn. Bài thấy được trong mục này có thể là mùa lá năm trước.</p>
   </div>
 </section>
@@ -426,7 +465,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     <div class="rv">
       <div class="eyebrow">Một ngày ở Khe Sanh</div>
       <h2 class="h2">Từ mây sớm<br>đến rừng phong.</h2>
-      <p class="lead">Hai lịch trình gợi ý, xuất phát từ trung tâm Khe Sanh. Giờ giấc có thể đổi theo thời tiết và mực nước hồ.</p>
+      <p class="lead">Hai lịch trình gợi ý, xuất phát từ trung tâm Khe Sanh; mỗi điểm dừng có nút chỉ đường Google Maps. Giờ giấc có thể đổi theo thời tiết và mực nước hồ.</p>
     </div>
     <div class="tabs" role="tablist" id="itTabs">__ITIN_TABS__</div>
     __ITIN_PANELS__
@@ -449,32 +488,30 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     <div class="rv">
       <div class="eyebrow">Điểm đến &amp; dịch vụ quanh hồ</div>
       <h2 class="h2">Đi, ở, ăn<br>ở Khe Sanh.</h2>
-      <p class="lead">__NPOI__ điểm: rừng phong, bến thuyền, thác, di tích, farmstay, homestay, quán ăn và cà phê. Bấm Google Maps hoặc Chỉ đường để mở bản đồ, gọi thẳng số điện thoại khi có.</p>
+      <p class="lead">__NPOI__ điểm: rừng phong, bến thuyền, thác, di tích, farmstay, homestay, quán ăn và cà phê. Bấm Google Maps hoặc Chỉ đường để mở bản đồ dẫn đường tới từng điểm.</p>
     </div>
     <div class="filt rv" id="filt">__CHIPS__</div>
     <div class="poigrid" id="poigrid">__POIS__</div>
     <button class="more" id="more" type="button" hidden>Xem thêm</button>
-    <p class="note rv">Số điện thoại, đánh giá và toạ độ đối chiếu Google Maps cuối tháng 10/2026, có thể đã đổi. Hãy gọi xác nhận trước khi đến. Trang này không nhận hoa hồng từ các điểm liệt kê.</p>
-  </div>
-</section>
-
-<section class="dark" id="dich-vu">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Đặt tour &amp; dịch vụ</div>
-      <h2 class="h2">Đi cùng<br>người bản địa.</h2>
-      <p class="lead">Tour, thuyền, hướng dẫn viên, chụp ảnh, xe và chỗ nghỉ do đối tác địa phương thực hiện. Giá dưới đây là giá tham khảo, được báo chính xác theo ngày đi và số người.</p>
-    </div>
-    <div class="svcgrid">__SVC__</div>
+    <p class="note rv">Toạ độ và đánh giá đối chiếu Google Maps cuối tháng 10/2026, có thể đã đổi. Trang này không bán dịch vụ và không nhận hoa hồng từ các điểm liệt kê.</p>
   </div>
 </section>
 
 <section class="dark" id="vi-tri" style="background:var(--deep);padding-top:72px">
   <div class="wrap">
     <div class="rv">
-      <div class="eyebrow">Vị trí</div>
-      <h2 class="h2">Cạnh đường Hồ Chí Minh<br>nhánh Tây.</h2>
-      <p class="lead">Hồ Rào Quán nằm ở Hướng Phùng và Khe Sanh, Quảng Trị, gần cửa khẩu Lao Bảo. Từ bến thuyền Km 13 ra rừng phong khoảng 30 phút đi thuyền, khi thuyền được phép hoạt động.</p>
+      <div class="eyebrow">Chỉ đường</div>
+      <h2 class="h2">Từ nhà bạn<br>đến rừng phong.</h2>
+      <p class="lead">Hồ Rào Quán nằm ở Hướng Phùng và Khe Sanh, Quảng Trị, cạnh đường Hồ Chí Minh nhánh Tây, gần cửa khẩu Lao Bảo. Bấm một nút để Google Maps dẫn đường từ vị trí hiện tại hoặc từ thành phố bạn xuất phát.</p>
+    </div>
+    <div class="mapwrap rv"><iframe title="Bản đồ Google khu vực rừng phong hương hồ Rào Quán" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=16.7075,106.683&amp;z=12&amp;hl=vi&amp;output=embed"></iframe></div>
+    <div class="route rv">
+      <div class="rh">Chỉ đường tới <b>Bến thuyền Km 13</b> (điểm ra rừng phong)</div>
+      <div class="mapbtns">__ROUTES__</div>
+    </div>
+    <div class="route rv">
+      <div class="rh">Hoặc chọn điểm đến khác, xuất phát từ vị trí của bạn</div>
+      <div class="mapbtns">__DESTS__</div>
     </div>
     <div class="dist rv">
       <div><b>~65 km</b><span>từ Đông Hà</span></div>
@@ -482,11 +519,19 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
       <div><b>~250 km</b><span>từ Đà Nẵng</span></div>
       <div><b>Km 13</b><span>bến thuyền ra rừng phong</span></div>
     </div>
-    <div class="mapbtns rv">
-      <a class="btn red" href="https://www.google.com/maps/search/?api=1&amp;query=16.7128354,106.6757503" target="_blank" rel="noopener">Bến thuyền Km 13 trên Google Maps</a>
-      <a class="btn line" href="https://www.google.com/maps/dir/?api=1&amp;destination=16.7128354,106.6757503&amp;travelmode=driving" target="_blank" rel="noopener">Chỉ đường tới bến</a>
+    <p class="note rv" style="margin-top:20px">Khoảng cách theo đường bộ, làm tròn, chỉ để tham khảo. Đoạn từ đường nhựa xuống bến là đường đất đỏ, trơn khi mưa. Trước khi đi hãy xem Thông báo mới nhất về hoạt động của thuyền.</p>
+  </div>
+</section>
+
+<section id="xanhmap">
+  <div class="wrap">
+    <div class="rv">
+      <div class="eyebrow">Liên kết Xanh Map</div>
+      <h2 class="h2">Điểm đến<br>trên Xanh Map.</h2>
+      <p class="lead">Các điểm quanh rừng phong hương được giới thiệu trên bản đồ du lịch xanh của tỉnh Quảng Trị. Bấm tên để xem trang giới thiệu, bấm Chỉ đường để mở Google Maps.</p>
     </div>
-    <p class="note rv" style="margin-top:20px">Khoảng cách theo đường bộ, làm tròn, chỉ để tham khảo. Đoạn từ đường nhựa xuống bến là đường đất đỏ, trơn khi mưa.</p>
+    <div class="xmgrid rv">__XANH__</div>
+    <p class="note rv"><a href="https://xanhmap.vn/ban-do" target="_blank" rel="noopener">Mở toàn bộ bản đồ Xanh Map ↗</a> · Nội dung giới thiệu thuộc xanhmap.vn; trang này chỉ dẫn liên kết.</p>
   </div>
 </section>
 
@@ -496,28 +541,19 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     <div class="rv faq-head">
       <div class="eyebrow">Nên biết</div>
       <h2 class="h2">Hỏi nhanh,<br>đáp gọn.</h2>
-      <p class="lead">Chưa thấy câu cần hỏi? Nhắn cho chúng tôi ở mục bên dưới.</p>
+      <p class="lead">Chưa thấy câu cần hỏi? Bấm vào biểu tượng trò chuyện ở góc phải màn hình để hỏi, câu trả lời có ngay.</p>
     </div>
   </div>
 </section>
 
-<section id="lien-he" style="padding-top:20px">
-  <div class="wrap">
-    <div class="contact-box rv">
-      <div>
-        <div class="eyebrow">Liên hệ</div>
-        <h2 class="h2">Để lại lời nhắn,<br>chúng tôi gọi lại.</h2>
-        <p class="lead">Chỉ cần tên, số điện thoại và vài dòng nội dung: ngày muốn đi, số người, cần tour, thuyền hay chỗ nghỉ. Tư vấn miễn phí.</p>
-        <p class="fine" style="margin-top:14px">Thông tin của bạn chỉ dùng để liên hệ lại về chuyến đi và không chia sẻ cho bên thứ ba. Gửi lời nhắn nghĩa là bạn đồng ý để chúng tôi gọi hoặc nhắn tin cho số đã nhập.</p>
-      </div>
-      <form id="form" autocomplete="on" novalidate>
-        <div class="chipsel" id="chips"></div>
-        <label>Họ tên<input name="name" required autocomplete="name" placeholder="Nguyễn Văn A"></label>
-        <label>Số điện thoại<input name="phone" required type="tel" inputmode="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
-        <label>Nội dung<textarea name="note" required placeholder="Ví dụ: 4 người, đi cuối tuần 20/12, cần thuyền và HDV"></textarea></label>
-        <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn red" id="send" type="submit"><span>Gửi lời nhắn</span></button>
-      </form>
+<section class="dark" id="gioi-thieu-trang" style="background:var(--deep)">
+  <div class="wrap trust">
+    <div class="rv"><div class="eyebrow">Về trang này</div><h2 class="h2">Thông tin<br>có nguồn.</h2></div>
+    <div class="tg rv">
+      <div><b>Có dẫn nguồn</b><p>Mỗi thông báo và bài viết đều gắn liên kết về báo chính thống: Tuổi Trẻ, VnExpress, Dân trí, Tiền Phong, Nhân Dân và các toà soạn khác.</p></div>
+      <div><b>Tự quét, tự cập nhật</b><p>Máy quét kiểm tra báo chí mỗi 6 giờ, chỉ nhận các toà soạn trong danh sách tin cậy và bài có nhắc đến rừng phong, hồ Rào Quán.</p></div>
+      <div><b>Không bán hàng</b><p>Trang không bán tour, không báo giá, không thu hoa hồng từ bất kỳ điểm nào. Mục đích duy nhất là thông tin và chỉ đường.</p></div>
+      <div><b>Độc lập</b><p>Không phải trang của cơ quan nhà nước hay ban quản lý rừng. Quy định hiện hành lấy theo thông báo của chính quyền địa phương.</p></div>
     </div>
   </div>
 </section>
@@ -530,24 +566,29 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     </div>
     <div>
       <h4>Khám phá</h4>
-      <a href="sa-ban/">Sa bàn 3D toàn màn hình</a><a href="#tin-tuc">Tin tức</a><a href="#hanh-trinh">Lịch trình gợi ý</a><a href="#diem-den">Điểm đến</a><a href="#an-toan">An toàn</a>
+      <a href="sa-ban/">Sa bàn 3D toàn màn hình</a><a href="#tin-tuc">Tin tức báo chí</a><a href="#vi-tri">Chỉ đường</a><a href="#xanhmap">Xanh Map</a><a href="#hanh-trinh">Lịch trình gợi ý</a><a href="#diem-den">Điểm đến</a><a href="#an-toan">An toàn</a>
     </div>
     <div>
       <h4>Lưu ý</h4>
-      <p>Giá, số điện thoại và tình trạng lá chỉ để tham khảo; hãy xác nhận trước khi đi. Khi vào khu vực rừng, hồ và vùng biên giới, hãy tuân thủ quy định của địa phương.</p>
+      <p>Tình trạng lá và hoạt động thuyền thay đổi theo ngày; hãy đối chiếu thông báo mới nhất của chính quyền. Khi vào khu vực rừng, hồ và vùng biên giới, hãy tuân thủ quy định của địa phương.</p>
     </div>
-    <p class="copy">Dữ liệu địa hình: SRTM (AWS Terrain Tiles). Đường và hồ: © OpenStreetMap contributors (ODbL). Toạ độ điểm đến đối chiếu Google Maps. Ảnh bìa bài báo thuộc về toà soạn tương ứng. Sa bàn dùng three.js và d3-contour.</p>
+    <p class="copy">Dữ liệu địa hình: SRTM (AWS Terrain Tiles). Đường và hồ: © OpenStreetMap contributors (ODbL). Toạ độ điểm đến đối chiếu Google Maps; liên kết điểm đến từ xanhmap.vn. Ảnh bìa bài báo thuộc về toà soạn tương ứng. Sa bàn dùng three.js và d3-contour.</p>
   </div>
 </footer>
+<button id="cbBtn" class="cbBtn" type="button" aria-label="Hỏi đáp nhanh" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>Hỏi nhanh</span></button>
+<div id="cb" class="cb" role="dialog" aria-label="Hỏi đáp tự động" hidden>
+  <div class="cbh"><b>Hỏi đáp rừng phong</b><small>Trả lời tự động từ thông tin đã đăng</small><button type="button" id="cbX" aria-label="Đóng">✕</button></div>
+  <div class="cbm" id="cbM" aria-live="polite"></div>
+  <div class="cbq" id="cbQ"></div>
+  <form class="cbf" id="cbF" autocomplete="off"><input id="cbI" placeholder="Nhập câu hỏi, ví dụ: thuyền có chạy không?" aria-label="Câu hỏi"><button type="submit">Gửi</button></form>
+</div>
 <div id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
-var NOTIFY={endpoint:'https://formsubmit.co/ajax/dd637a1b9e44491b5da94360143241d7',telegram:null};
 var MOODS=__MOODS__;
 var PH=['assets/photos/thuyen-rung-phong-s.jpg','assets/photos/loi-mon-rung-s.jpg','assets/photos/dong-nuoc-la-do-s.jpg','assets/photos/toan-canh-ho-s.jpg'];
-var SVC_LABEL={tour:'Đặt tour',boat:'Đi thuyền',guide:'Thuê HDV',photo:'Chụp hình',car:'Đặt xe',stay:'Lưu trú'};
 function toast(m){var t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('show')},3200)}
 /* nav */
 var nav=$('#nav'),bg=$('#burger');
@@ -568,8 +609,7 @@ var lb=$('#lb');$$('.gal figure').forEach(function(f){f.onclick=function(){$('im
 lb.onclick=function(){lb.classList.remove('on')};document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
 /* trải nghiệm */
 function mood(i){var m=MOODS[i];$$('#moods button').forEach(function(b,k){b.classList.toggle('on',k===i)});
-  $('#answer').innerHTML='<div class="d">'+m[0]+'</div><span class="when">'+m[1]+'</span><p>'+m[2]+'</p><a class="btn red" href="#lien-he" data-svc="'+m[3]+'">Hỏi giá và lịch</a>';
-  bindSvc($('#answer'))}
+  $('#answer').innerHTML='<div class="d">'+m[0]+'</div><span class="when">'+m[1]+'</span><p>'+m[2]+'</p><a class="btn red" href="#vi-tri">Chỉ đường</a>'}
 $$('#moods button').forEach(function(b){b.onclick=function(){mood(+b.dataset.i)}});mood(0);
 /* lịch trình */
 $$('#itTabs button').forEach(function(b){b.onclick=function(){var k=b.dataset.k;
@@ -581,26 +621,20 @@ function applyPoi(){var n=0,tot=0;$$('.poi').forEach(function(p){var ok=cur==='a
   var mb=$('#more');mb.hidden=showAll||tot<=LIM;mb.textContent='Xem thêm '+(tot-LIM)+' điểm'}
 $$('#filt button').forEach(function(b){b.onclick=function(){cur=b.dataset.c;showAll=false;$$('#filt button').forEach(function(x){x.classList.toggle('on',x===b)});applyPoi()}});
 $('#more').onclick=function(){showAll=true;applyPoi()};applyPoi();
-/* form */
-var sel={};
-function bindSvc(root){$$('[data-svc]',root||document).forEach(function(b){b.onclick=function(e){var k=b.dataset.svc;var label=SVC_LABEL[k]||k;pre(label)}});$$('[data-pre]',root||document).forEach(function(b){b.onclick=function(){pre(b.dataset.pre)}})}
-function pre(label){var ta=$('#form [name=note]');var tag='['+label+']';if(ta.value.indexOf(tag)<0)ta.value=(tag+' '+ta.value).trim()+' ';setTimeout(function(){location.hash='#lien-he';ta.focus({preventScroll:true})},50)}
-bindSvc();
-var CH=['Tour 1 ngày','Tour 2N1Đ','Đi thuyền','Thuê HDV','Chụp ảnh','Xe đưa đón','Homestay','Hỏi tình trạng lá'];
-$('#chips').innerHTML=CH.map(function(c){return '<button type="button">'+c+'</button>'}).join('');
-$$('#chips button').forEach(function(b){b.onclick=function(){var on=b.classList.toggle('on');var ta=$('#form [name=note]'),tag='['+b.textContent+']';
-  if(on&&ta.value.indexOf(tag)<0)ta.value=(tag+' '+ta.value).trim()+' ';if(!on)ta.value=ta.value.replace(tag+' ','').replace(tag,'')}});
-$('#form').addEventListener('submit',function(ev){ev.preventDefault();var f=ev.target;
-  if(f._honey&&f._honey.value)return;
-  var n=f.name.value.trim(),p=f.phone.value.trim(),t=f.note.value.trim();
-  if(!n||!p||!t){toast('Vui lòng nhập đủ họ tên, số điện thoại và nội dung');return}
-  if(p.replace(/\D/g,'').length<9){toast('Số điện thoại chưa đúng');f.phone.focus();return}
-  var btn=$('#send'),sp=$('span',btn);btn.disabled=true;sp.textContent='Đang gửi…';
-  var body={_subject:'[rungphonghuong.com] Liên hệ: '+n+' · '+p,_template:'table',_captcha:'false','Họ tên':n,'Số điện thoại':p,'Nội dung':t,'Trang':location.href};
-  fetch(NOTIFY.endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
-   .then(function(r){if(!r.ok)throw 0;toast('Đã gửi. Chúng tôi sẽ liên hệ lại sớm.');f.reset();$$('#chips button').forEach(function(x){x.classList.remove('on')})})
-   .catch(function(){toast('Chưa gửi được, vui lòng thử lại sau.')})
-   .then(function(){btn.disabled=false;sp.textContent='Gửi lời nhắn'})});
+/* hỏi đáp tự động */
+var KB=__KB__;
+function nz(s){return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase()}
+var cb=$('#cb'),cbB=$('#cbBtn'),cbM=$('#cbM'),cbQ=$('#cbQ');
+function say(t,me){var d=document.createElement('div');d.className='m '+(me?'me':'bot');d.innerHTML=t;cbM.appendChild(d);cbM.scrollTop=cbM.scrollHeight}
+function ask(q){q=q.trim();if(!q)return;say(esc(q),1);var n=' '+nz(q)+' ',best=null,bs=0;
+  KB.forEach(function(e){var s=0;e.k.forEach(function(w){if(n.indexOf(w)>-1)s+=w.length>4?2:1});if(s>bs){bs=s;best=e}});
+  setTimeout(function(){say(best&&bs>0?best.a:'Mình chưa có thông tin đúng câu này. Bạn xem mục <a href="#tin-tuc">Tin tức báo chí</a>, <a href="#vi-tri">Chỉ đường</a> hoặc thử hỏi: thuyền, mùa lá, đường đi, an toàn.')},250)}
+function openCb(o){cb.hidden=!o;cbB.setAttribute('aria-expanded',o);cbB.classList.toggle('off',o);if(o&&!cbM.children.length){say('Xin chào! Mình trả lời nhanh về rừng phong hương: thuyền, mùa lá, đường đi, an toàn. Bạn chọn câu bên dưới hoặc gõ câu hỏi.')}}
+cbB.onclick=function(){openCb(true)};$('#cbX').onclick=function(){openCb(false)};
+cbQ.innerHTML=KB.filter(function(e){return e.q}).map(function(e){return '<button type="button">'+esc(e.q)+'</button>'}).join('');
+$$('#cbQ button').forEach(function(b){b.onclick=function(){ask(b.textContent)}});
+$('#cbF').addEventListener('submit',function(ev){ev.preventDefault();var i=$('#cbI');ask(i.value);i.value=''});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')openCb(false)});
 /* báo chí: tải bản mới nhất */
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function fd(d){var m=/^(\d{4})-(\d\d)-(\d\d)/.exec(d||'');return m?m[3]+'/'+m[2]+'/'+m[1]:esc(d)}
@@ -611,6 +645,7 @@ fetch('data/press.json?t='+Math.floor(Date.now()/3600000)).then(function(r){retu
     var img=a.image?'<img src="'+esc(a.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nf\')">':'';
     var by=[a.author,a.outlet].filter(Boolean).join(' · ');
     return '<a class="art'+(i===0?' big':'')+'" href="'+esc(a.url)+'" target="_blank" rel="noopener"><span class="th'+(a.image?'':' nf')+'" style="background-image:url('+PH[i%PH.length]+')">'+img+'<span class="src">'+esc(a.outlet)+'</span></span><span class="bd"><time datetime="'+esc(a.date)+'">'+fd(a.date)+'</time><b>'+esc(a.title)+'</b><span class="by">'+esc(by)+'</span><span class="rd">Đọc bài ↗</span></span></a>'}).join('');
+  $('#rest').innerHTML=it.length>(it.length>=8?8:5)?'<h3>Tất cả bài viết ('+it.length+')</h3>'+it.slice(it.length>=8?8:5).map(function(a){return '<a href="'+esc(a.url)+'" target="_blank" rel="noopener"><time>'+fd(a.date)+'</time><b>'+esc(a.title)+'</b><span>'+esc(a.outlet)+' ↗</span></a>'}).join(''):'';
   var seen={},o='';it.forEach(function(a){if(seen[a.domain])return;seen[a.domain]=1;o+='<a class="ol" href="https://'+esc(a.domain)+'/" target="_blank" rel="noopener"><img src="https://www.google.com/s2/favicons?domain='+esc(a.domain)+'&sz=64" alt="" width="22" height="22" loading="lazy" referrerpolicy="no-referrer"><span>'+esc(a.outlet)+'</span></a>'});
   $('#outlets').innerHTML=o}).catch(function(){});
 })();
