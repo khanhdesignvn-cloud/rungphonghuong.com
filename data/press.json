@@ -1,11 +1,165 @@
 {
- "updated": "2026-12-03T20:30+07:00",
+ "updated": "2026-12-03T20:13+07:00",
  "items": [
-  {"url":"https://nhandan.vn/ocop/rung-phong-huong-mua-thay-ao-post935169.html","title":"Rừng phong hương mùa thay áo","outlet":"Nhân Dân","domain":"nhandan.vn","date":"2026-01-05","image":"https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-Fx1GYQ9OsoHzgxwwuiBt-FtqHMzMy_nxP-uhqd2Aplpt64TzaMzsaZYpKoJ29hUdw/14.png.webp","author":"Hiếu Minh","added":"2026-12-03"},
-  {"url":"https://nhandan.vn/mua-la-phong-huong-giua-dai-ngan-post931025.html","title":"Mùa lá phong hương giữa đại ngàn","outlet":"Nhân Dân","domain":"nhandan.vn","date":"2025-12-18","image":"https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-GFc2f7qa5S1qicxCgxFgUv_TyWeLsh9Nmacye16s6Ip/112.jpg.webp","author":"Mỹ Hạnh","added":"2026-12-03"},
-  {"url":"https://baodanang.vn/rung-phong-khe-sanh-kham-pha-mua-la-do-doc-dao-o-quang-tri-3314582.html","title":"Rừng phong Khe Sanh: Khám phá mùa lá đỏ độc đáo ở Quảng Trị","outlet":"Báo Đà Nẵng","domain":"baodanang.vn","date":"2025-12-12","image":"https://bqn.1cdn.vn/thumbs/1200x630/2025/12/12/img_b39d13c2.jpg","author":"Phố Hội","added":"2026-12-03"},
-  {"url":"https://www.24h.com.vn/du-lich-24h/rung-phong-khe-sanh-doi-mau-la-hut-khach-trekking-c76a1719506.html","title":"Rừng phong Khe Sanh đổi màu lá, hút khách trekking","outlet":"24h","domain":"24h.com.vn","date":"2025-12-12","image":"https://cdn.24h.com.vn/upload/4-2025/images/2025-12-06/adt1764987755-trekking-ngam-rung-phong-doi-mau-o-q__anh_cat_3_2-auto-crop-watermark.jpg","author":"Tuấn Anh","added":"2026-12-03"},
-  {"url":"https://baolamdong.vn/khe-sanh-trai-nghiem-trekking-san-mua-la-phong-do-doc-dao-409725.html","title":"Khe Sanh: Trải nghiệm trekking săn mùa lá phong đỏ độc đáo","outlet":"Báo Lâm Đồng","domain":"baolamdong.vn","date":"2025-12-12","image":"https://daknong.1cdn.vn/thumbs/1200x630/2025/12/12/img_b39d13c2.jpg","author":null,"added":"2026-12-03"},
-  {"url":"https://tuoitre.vn/luu-luyen-mua-phong-huong-thay-la-tren-dat-quang-tri-20240104093517345.htm","title":"Lưu luyến mùa phong hương thay lá trên đất Quảng Trị","outlet":"Tuổi Trẻ","domain":"tuoitre.vn","date":"2024-01-04","image":null,"author":null,"added":"2026-12-03"}
+  {
+   "url": "https://www.vietnam.vn/thi-diem-khai-thac-du-lich-tai-rung-phong-huong-va-long-ho-thuy-dien-quang-tri",
+   "title": "Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ thuỷ điện Quảng Trị",
+   "outlet": "Vietnam.vn",
+   "domain": "vietnam.vn",
+   "date": "2026-12-03",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/03/1796294584847_anh_1_20261203163423.jpeg",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://tuoitre.vn/thuyen-dua-khach-ngam-rung-phong-huong-o-quang-tri-hoat-dong-lai-tu-ngay-4-12-10026120311324146.htm",
+   "title": "Thuyền đưa khách ngắm rừng phong hương ở Quảng Trị hoạt động lại từ ngày 4-12",
+   "outlet": "Tuổi Trẻ",
+   "domain": "tuoitre.vn",
+   "date": "2026-12-03",
+   "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/3/thuyem-179629132871272946165-33-0-1080-2000-crop-17962913384461973305647.jpg",
+   "author": "THANH NGUYÊN",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://thanhnien.vn/phuong-tien-dam-bao-moi-duoc-cho-khach-tham-quan-rung-phong-huong-quang-tri-185261202114640693.htm",
+   "title": "Phương tiện đảm bảo mới được chở khách tham quan rừng phong hương Quảng Trị",
+   "outlet": "Thanh Niên",
+   "domain": "thanhnien.vn",
+   "date": "2026-12-02",
+   "image": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/2/phong-huong-1796193631927764139035-0-54-889-1476-crop-17961936440052131297558.jpg",
+   "author": "Bá Cường",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://vnexpress.net/quang-tri-dung-hoat-dong-cheo-do-dua-khach-ngam-rung-phong-huong-5151405.html",
+   "title": "Quảng Trị dừng hoạt động chèo đò đưa khách ngắm rừng phong hương",
+   "outlet": "VnExpress",
+   "domain": "vnexpress.net",
+   "date": "2026-12-02",
+   "image": "https://i1-dulich.vnecdn.net/2026/12/02/6a7bcaa4caeb45b51cfa-179619260-5775-5976-1796192659.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=5hAs43sDNyxceOIvFkliag",
+   "author": "VnExpress",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://tienphong.vn/rung-phong-huong-dep-nhu-troi-au-noi-lo-du-lich-tu-phat-post1899042.tpo",
+   "title": "Rừng phong hương đẹp như 'trời Âu' nỗi lo du lịch tự phát",
+   "outlet": "Tiền Phong",
+   "domain": "tienphong.vn",
+   "date": "2026-12-01",
+   "image": "http://www.bing.com/th?id=ONUT.F956oa9sumQiMoXtapuAlQ&pid=News",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.vietnam.vn/khuyen-cao-khong-to-chuc-di-ngam-rung-phong-huong-tu-phat",
+   "title": "Khuyến cáo không tổ chức đi ngắm rừng phong hương tự phát",
+   "outlet": "Vietnam.vn",
+   "domain": "vietnam.vn",
+   "date": "2026-12-01",
+   "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/01/1796122822748_01a23035-017b-7049-9a96-4e35e5bcea75.jpeg",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://tuoitre.vn/den-rung-phong-huong-quang-tri-mua-thay-la-can-luu-y-dieu-gi-100261107201611457.htm",
+   "title": "Đến rừng phong hương Quảng Trị mùa thay lá cần lưu ý điều gì?",
+   "outlet": "Tuổi Trẻ",
+   "domain": "tuoitre.vn",
+   "date": "2026-11-07",
+   "image": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/11/7/rungphong-1794063601059353644445-78-0-1125-2000-crop-17940636326421924926688.jpg",
+   "author": "THANH NGUYÊN",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://nguoiquansat.vn/canh-rung-phong-do-dep-nhu-troi-au-giua-vung-dat-lua-quang-tri-dang-vao-mua-thay-la-dep-nhat-nam-canh-sac-son-thuy-huu-tinh-khien-bao-nguoi-me-dam-326518.html",
+   "title": "Cánh rừng phong đỏ đẹp như trời Âu giữa vùng 'đất lửa' Quảng Trị: Đang vào mùa thay lá đẹp nhất năm, cảnh sắc sơn thủy hữu tình khiến bao người mê đắm",
+   "outlet": "Người Quan Sát",
+   "domain": "nguoiquansat.vn",
+   "date": "2026-11-06",
+   "image": "https://nqs.1cdn.vn/thumbs/1200x630/2026/11/06/7B30_nguyen-duc-hieu-1_1793933473.jpg",
+   "author": "Bảo Lam",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://vietnamnet.vn/rung-phong-huong-gan-ngoi-chua-co-o-hai-phong-hut-khach-check-in-mua-thay-la-2481625.html",
+   "title": "Rừng phong hương gần ngôi chùa cổ ở Hải Phòng hút khách check-in mùa thay lá",
+   "outlet": "VietNamNet",
+   "domain": "vietnamnet.vn",
+   "date": "2026-01-14",
+   "image": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/1/14/rung-phong-huong-gan-ngoi-chua-co-o-hai-phong-hut-khach-check-in-mua-thay-la-1758.jpg?width=0&s=o2o-Rnuzv6eo5-Jjmb85Ag",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://nhandan.vn/ocop/rung-phong-huong-mua-thay-ao-post935169.html",
+   "title": "Rừng phong hương mùa thay áo",
+   "outlet": "Nhân Dân",
+   "domain": "nhandan.vn",
+   "date": "2026-01-05",
+   "image": "https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-Fx1GYQ9OsoHzgxwwuiBt-FtqHMzMy_nxP-uhqd2Aplpt64TzaMzsaZYpKoJ29hUdw/14.png.webp",
+   "author": "Hiếu Minh",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://nhandan.vn/mua-la-phong-huong-giua-dai-ngan-post931025.html",
+   "title": "Mùa lá phong hương giữa đại ngàn",
+   "outlet": "Nhân Dân",
+   "domain": "nhandan.vn",
+   "date": "2025-12-18",
+   "image": "https://cdn.nhandan.vn/images/IvCZyovHroGqKo00FqhL-GFc2f7qa5S1qicxCgxFgUv_TyWeLsh9Nmacye16s6Ip/112.jpg.webp",
+   "author": "Mỹ Hạnh",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://baodanang.vn/rung-phong-khe-sanh-kham-pha-mua-la-do-doc-dao-o-quang-tri-3314582.html",
+   "title": "Rừng phong Khe Sanh: Khám phá mùa lá đỏ độc đáo ở Quảng Trị",
+   "outlet": "Báo Đà Nẵng",
+   "domain": "baodanang.vn",
+   "date": "2025-12-12",
+   "image": "https://bqn.1cdn.vn/thumbs/1200x630/2025/12/12/img_b39d13c2.jpg",
+   "author": "Phố Hội",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://www.24h.com.vn/du-lich-24h/rung-phong-khe-sanh-doi-mau-la-hut-khach-trekking-c76a1719506.html",
+   "title": "Rừng phong Khe Sanh đổi màu lá, hút khách trekking",
+   "outlet": "24h",
+   "domain": "24h.com.vn",
+   "date": "2025-12-12",
+   "image": "https://cdn.24h.com.vn/upload/4-2025/images/2025-12-06/adt1764987755-trekking-ngam-rung-phong-doi-mau-o-q__anh_cat_3_2-auto-crop-watermark.jpg",
+   "author": "Tuấn Anh",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://baolamdong.vn/khe-sanh-trai-nghiem-trekking-san-mua-la-phong-do-doc-dao-409725.html",
+   "title": "Khe Sanh: Trải nghiệm trekking săn mùa lá phong đỏ độc đáo",
+   "outlet": "Báo Lâm Đồng",
+   "domain": "baolamdong.vn",
+   "date": "2025-12-12",
+   "image": "https://daknong.1cdn.vn/thumbs/1200x630/2025/12/12/img_b39d13c2.jpg",
+   "author": null,
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://kenh14.vn/khong-phai-han-quoc-nhat-ban-day-la-rung-phong-o-viet-nam-du-khach-nhan-xet-chang-can-di-nuoc-ngoai-215251122212332182.chn",
+   "title": "Không phải Hàn Quốc, Nhật Bản, đây là rừng phong ở Việt Nam: Du khách nhận xét \"Chẳng cần đi nước ngoài\"",
+   "outlet": "Kenh14",
+   "domain": "kenh14.vn",
+   "date": "2025-11-22",
+   "image": "https://kenh14cdn.com/thumb_w/1200/203336854389633024/2025/11/22/avatar1763821294331-176382129492617368561-134-0-500-700-crop-17638213520361451130523.jpg",
+   "author": "Thu Phương",
+   "added": "2026-12-03"
+  },
+  {
+   "url": "https://tuoitre.vn/luu-luyen-mua-phong-huong-thay-la-tren-dat-quang-tri-20240104093517345.htm",
+   "title": "Lưu luyến mùa phong hương thay lá trên đất Quảng Trị",
+   "outlet": "Tuổi Trẻ",
+   "domain": "tuoitre.vn",
+   "date": "2024-01-04",
+   "image": null,
+   "author": null,
+   "added": "2026-12-03"
+  }
  ]
 }
