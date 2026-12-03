@@ -38,6 +38,7 @@ jobs:
           git add data/press.json data/press-scan.log assets/press index.html gioi-thieu tin-tuc en feed.xml sitemap.xml
           if ! git diff --cached --quiet; then
             git commit -m "Cập nhật bài báo mới ($(date -u +'%Y-%m-%d %H:%M' ) UTC)"
+            git pull --rebase -X theirs origin main || true
             git push
           else
             echo "Không có bài mới"
