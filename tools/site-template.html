@@ -108,7 +108,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 /* TICKER */
 .ticker{background:var(--do);color:#fff;overflow:hidden;white-space:nowrap;padding:16px 0 11px}
 .ticker .row{display:inline-flex;gap:30px;animation:run 36s linear infinite;font-family:var(--display);font-size:clamp(22px,4vw,34px);text-transform:uppercase}
-.ticker .row span:nth-child(even){color:var(--dem)}
+.ticker .row span.lf{width:.95em;height:.95em;align-self:center;background:var(--dem);-webkit-mask:url(brand/icon-moi.svg) center/contain no-repeat;mask:url(brand/icon-moi.svg) center/contain no-repeat}
 @keyframes run{to{transform:translateX(-50%)}}
 
 /* TIN TỨC */
@@ -646,7 +646,7 @@ function hideLd(){ld.classList.add('off')}
 fr.addEventListener('load',function(){setTimeout(hideLd,900)});setTimeout(hideLd,9000);
 /* ticker */
 var words=['Ào ào lá đỏ','Rừng phong hương','Hồ Rào Quán','Hướng Phùng','Mùa lá 15/12 – 5/1','Quảng Trị'],tk=$('#ticker'),h='';
-for(var i=0;i<2;i++)words.forEach(function(w){h+='<span>'+w+'</span><span>✦</span>'});tk.innerHTML=h+h;
+for(var i=0;i<2;i++)words.forEach(function(w){h+='<span>'+w+'</span><span class="lf"></span>'});tk.innerHTML=h+h;
 /* reveal */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
 $$('.rv').forEach(function(el){io.observe(el)});
