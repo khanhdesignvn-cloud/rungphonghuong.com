@@ -8,10 +8,10 @@ D = json.load(open(f'{T}/data/site.json', encoding='utf-8'))
 PRESS = json.load(open(f'{ROOT}/data/press.json', encoding='utf-8'))
 fonts = open(f'{T}/data/fonts.css', encoding='utf-8').read()
 tpl = open(f'{T}/site-template.html', encoding='utf-8').read()
-icon = open(f'{ROOT}/brand/icon-B-thap-phong.svg', encoding='utf-8').read()
+icon = open(f'{ROOT}/brand/icon-moi.svg', encoding='utf-8').read()
 icon = re.sub(r'width="\d+" height="\d+"', '', icon, 1).replace('<svg ', '<svg aria-hidden="true" ', 1)
 # bản biểu tượng cho nền tối: nét kem
-icon_light = icon.replace('#15584F', '#F6E7C9')
+icon_light = icon
 e = html.escape
 POI = {p['id']: p for p in D['POIS']}
 CAT = D['CAT']; STATUS = D['STATUS']

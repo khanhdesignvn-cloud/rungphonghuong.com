@@ -12,11 +12,11 @@ style = re.search(r'<style>.*?</style>', idx, re.S).group(0)
 def fix(s, pre='../'):
     s = re.sub(r'href="#', f'href="{pre}#', s)
     s = re.sub(r'href="(gioi-thieu|tin-tuc|sa-ban|en)/', rf'href="{pre}\1/', s)
-    s = s.replace('href="feed.xml', f'href="{pre}feed.xml')
+    s = s.replace('href="feed.xml', f'href="{pre}feed.xml').replace('src="brand/', f'src="{pre}brand/')
     return s
 nav = fix(re.search(r'<nav id="nav">.*?</nav>', idx, re.S).group(0))
 foot = fix(re.search(r'<footer>.*?</footer>', idx, re.S).group(0))
-icon_link = '<link rel="icon" type="image/svg+xml" href="../brand/icon-B-thap-phong.svg">'
+icon_link = '<link rel="icon" type="image/svg+xml" href="../brand/icon-moi.svg">'
 extra_css = '''<style>
 .pg{padding:120px 0 70px}.pg h1{font-size:clamp(40px,8vw,84px);margin:8px 0 18px}.pg .lead{max-width:760px}
 .pg h2{font-size:clamp(26px,4.4vw,40px);margin:46px 0 12px}.pg p{margin:0 0 12px;max-width:760px}.pg ul{max-width:760px;padding-left:20px}.pg li{margin:6px 0}
