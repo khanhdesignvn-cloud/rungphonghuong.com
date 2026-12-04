@@ -1,22 +1,29 @@
-2026-12-04T08:37+07:00
-rss lỗi https://www.bing.com/news/search?q=%22H%C6%B0%E1%BB%9Bng%20Ph%C3%B9ng%22%20r%E1%BB%ABng%20phong&format=rss&setlang=vi&cc=VN not well-formed (invalid token): line 1, column 41
-rss lỗi https://www.bing.com/news/search?q=%22r%E1%BB%ABng%20phong%20h%C6%B0%C6%A1ng%22%20Qu%E1%BA%A3ng%20Tr%E1%BB%8B&format=rss&setlang=vi&cc=VN not well-formed (invalid token): line 1, column 41
-rss lỗi https://www.bing.com/news/search?q=thuy%E1%BB%81n%20%22h%E1%BB%93%20R%C3%A0o%20Qu%C3%A1n%22&format=rss&setlang=vi&cc=VN not well-formed (invalid token): line 1, column 41
-rss lỗi https://www.bing.com/news/search?q=%22phong%20h%C6%B0%C6%A1ng%22%20Khe%20Sanh&format=rss&setlang=vi&cc=VN not well-formed (invalid token): line 1, column 41
-rss: 57 mục
+2026-12-04T08:38+07:00
+rss: 92 mục
 bỏ domain baomoi.com Điểm đến như trời Âu ở Quảng Trị, khách ghé 10 lần chưa chán
 bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
 bỏ domain baomoi.com Quảng Trị dừng hoạt động chèo đò tự phát đưa khách ngắm rừng
 bỏ domain nongthonviet.vn Rừng phong hương của ai?
 bỏ domain baotuyenquang.com.vn Điểm đến xanh giữa đại ngàn Trường Sơn
-bỏ domain baomoi.com Cà phê Khe Sanh kể câu chuyện hoà bình
+bỏ domain vietgiaitri.com Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ t
+bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
+bỏ domain nongthonviet.vn Rừng phong hương của ai?
+bỏ domain baomoi.com Quảng Trị dừng hoạt động chèo đò tự phát đưa khách ngắm rừng
+bỏ domain vietgiaitri.com Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ t
+bỏ domain baomoi.com Điểm đến như trời Âu ở Quảng Trị, khách ghé 10 lần chưa chán
+bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
+bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
+bỏ domain baomoi.com 1 giờ 8 liên quan
 bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
 bỏ domain baomoi.com Quảng Trị dừng hoạt động chèo đò tự phát đưa khách ngắm rừng
 bỏ domain dangcongsan.vn Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ t
-bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
-bỏ domain baomoi.com Quảng Trị dừng hoạt động chèo đò tự phát đưa khách ngắm rừng
 bỏ domain nongthonviet.vn Rừng phong hương của ai?
-bỏ domain dangcongsan.org.vn Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ t
+bỏ domain baotuyenquang.com.vn Điểm đến xanh giữa đại ngàn Trường Sơn
+bỏ domain baomoi.com Sức hút Khe Sanh
+bỏ domain baomoi.com Cà phê Khe Sanh kể câu chuyện hoà bình
+bỏ domain vietgiaitri.com Thí điểm khai thác du lịch tại rừng phong hương và lòng hồ t
+bỏ domain kienthuc.net.vn Quảng Trị dừng thuyền tự phát đưa khách ngắm rừng phong hươn
+bỏ domain nongthonviet.vn Rừng phong hương của ai?
 bỏ domain baomoi.com 1 giờ 8 liên quan
 bỏ domain baomoi.com Điểm đến như trời Âu ở Quảng Trị, khách ghé 10 lần chưa chán
-xong: 23 bài, thêm 0, bỏ {'domain': 15, 'title': 8, 'dup': 34}
+xong: 23 bài, thêm 0, bỏ {'domain': 26, 'title': 15, 'dup': 51}
