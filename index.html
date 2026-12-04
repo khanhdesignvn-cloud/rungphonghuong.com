@@ -303,16 +303,12 @@ input:focus,textarea:focus{outline:none;border-color:var(--vang)}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 
 /* FOOTER */
-footer{background:var(--deep);color:rgba(251,244,227,.78);padding:46px 0 34px;font-size:14px}
-footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
-@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
-footer h4{font-family:var(--display);font-weight:normal;text-transform:uppercase;font-size:18px;color:var(--kem);margin:0 0 10px}
-footer a{display:block;text-decoration:none;padding:3px 0}
-footer .logo{margin-bottom:12px}
-footer{position:relative;padding-bottom:78px}footer .copy{padding-left:140px}
-footer a.seal{position:absolute;left:max(16px,calc((100vw - 1160px)/2));bottom:64px;padding:0;width:112px}footer a.seal img{width:100%;height:auto;display:block}
-@media(max-width:700px){footer{padding-bottom:84px}footer .copy{padding-left:0}footer a.seal{position:static;margin:18px auto 0;width:104px}}
-footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding-top:18px;font-size:12.5px;color:rgba(251,244,227,.55)}
+footer{background:var(--deep);color:rgba(251,244,227,.78);padding:56px 0 30px;font-size:14px;text-align:center}
+footer a.seal{display:block;width:112px;margin:0 auto 26px;padding:0}footer a.seal img{width:100%;height:auto;display:block}
+footer .fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;margin:0 auto 22px;max-width:860px}
+footer .fl a{text-decoration:none;padding:3px 0;color:rgba(251,244,227,.85)}footer .fl a:hover{color:var(--do2)}
+footer .fn{max-width:640px;margin:0 auto;color:rgba(251,244,227,.6);font-size:13px}
+footer .copy{max-width:760px;margin:30px auto 0;border-top:1px solid rgba(246,231,201,.1);padding-top:16px;font-size:11px;font-weight:300;line-height:1.7;color:rgba(251,244,227,.42);letter-spacing:.01em}
 
 /* chỉ đường, xanh map, tin tức, tin cậy, hỏi đáp */
 .mapwrap{border-radius:22px;overflow:hidden;margin-top:28px;aspect-ratio:16/8;background:#0d3530;border:1px solid rgba(246,231,201,.15)}
@@ -773,21 +769,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 
 <footer>
   <div class="wrap">
-    <div>
-      <a class="logo" href="#top"><img src="brand/logo-rung-phong-huong-ngang.svg" alt="Rừng phong hương · Ào ào lá đỏ" width="216" style="height:52px" height="55"></a>
-      <p>Trang thông tin du lịch độc lập về rừng phong hương hồ Rào Quán, xã Hướng Phùng, Quảng Trị. Không phải trang chính thức của cơ quan nhà nước hay ban quản lý rừng.</p>
-    </div>
-    <div>
-      <h4>Khám phá</h4>
-      <a href="sa-ban/">Sa bàn 3D toàn màn hình</a><a href="tin-tuc/">Tin tức báo chí</a><a href="gioi-thieu/">Giới thiệu &amp; quy chế biên tập</a><a href="en/">English</a><a href="#vi-tri">Chỉ đường</a><a href="#xanhmap">Xanh Map</a><a href="#hanh-trinh">Lịch trình gợi ý</a><a href="#diem-den">Điểm đến</a><a href="#an-toan">An toàn</a>
-    </div>
-    <div>
-      <h4>Lưu ý</h4>
-      <p>Tình trạng lá và hoạt động thuyền thay đổi theo ngày; hãy đối chiếu thông báo mới nhất của chính quyền. Khi vào khu vực rừng, hồ và vùng biên giới, hãy tuân thủ quy định của địa phương.</p>
-    </div>
+    <a class="seal" href="#top" aria-label="Về đầu trang"><img src="brand/logo-tron.svg" alt="Rừng phong hương · Ào ào lá đỏ" width="110" height="110" loading="lazy"></a>
+    <div class="fl"><a href="sa-ban/">Sa bàn 3D toàn màn hình</a><a href="tin-tuc/">Tin tức báo chí</a><a href="gioi-thieu/">Giới thiệu &amp; quy chế biên tập</a><a href="en/">English</a><a href="#vi-tri">Chỉ đường</a><a href="#xanhmap">Xanh Map</a><a href="#hanh-trinh">Lịch trình gợi ý</a><a href="#diem-den">Điểm đến</a><a href="#an-toan">An toàn</a></div>
+    <p class="fn">Trang thông tin du lịch độc lập, không phải trang chính thức của cơ quan nhà nước hay ban quản lý rừng. Tình trạng lá và hoạt động thuyền thay đổi theo ngày; hãy đối chiếu thông báo mới nhất của chính quyền.</p>
     <p class="copy">Dữ liệu địa hình: SRTM (AWS Terrain Tiles). Đường và hồ: © OpenStreetMap contributors (ODbL). Toạ độ điểm đến đối chiếu Google Maps; liên kết điểm đến từ xanhmap.vn. Ảnh bìa bài báo thuộc về toà soạn tương ứng. Sa bàn dùng three.js và d3-contour.</p>
   </div>
-  <a class="seal" href="#top" aria-label="Về đầu trang"><img src="brand/logo-tron.svg" alt="Rừng phong hương · Ào ào lá đỏ" width="110" height="100" loading="lazy"></a>
 </footer>
 <button id="cbBtn" class="cbBtn" type="button" aria-label="Hỏi đáp nhanh" aria-expanded="false"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>Hỏi nhanh</span></button>
 <div id="cb" class="cb" role="dialog" aria-label="Hỏi đáp tự động" hidden>
