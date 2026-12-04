@@ -286,6 +286,9 @@ footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:28px}
 footer h4{font-family:var(--display);font-weight:normal;text-transform:uppercase;font-size:18px;color:var(--kem);margin:0 0 10px}
 footer a{display:block;text-decoration:none;padding:3px 0}
 footer .logo{margin-bottom:12px}
+footer{position:relative;padding-bottom:78px}footer .copy{padding-left:140px}
+footer a.seal{position:absolute;left:max(16px,calc((100vw - 1160px)/2));bottom:64px;padding:0;width:112px}footer a.seal img{width:100%;height:auto;display:block}
+@media(max-width:700px){footer{padding-bottom:84px}footer .copy{padding-left:0}footer a.seal{position:static;margin:18px auto 0;width:104px}}
 footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding-top:18px;font-size:12.5px;color:rgba(251,244,227,.55)}
 
 /* chỉ đường, xanh map, tin tức, tin cậy, hỏi đáp */
@@ -314,6 +317,14 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 .tg b{display:block;font-family:var(--display);font-weight:normal;text-transform:uppercase;color:var(--vang);font-size:18px;margin-bottom:6px}
 .tg p{margin:0;font-size:14.5px;line-height:1.5;color:rgba(251,244,227,.85)}
 .cbBtn{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:55;display:flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--do);color:#fff;font:inherit;font-weight:600;font-size:14.5px;padding:13px 18px 13px 15px;cursor:pointer;box-shadow:0 10px 28px rgba(10,38,34,.35)}
+.cbBtn{width:60px;height:60px;padding:0;justify-content:center;border-radius:50%;animation:cbShake 5s ease-in-out 2s infinite}
+.cbBtn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cbBtn svg{width:28px;height:28px}
+.cbBtn::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--do);opacity:0;animation:cbPulse 5s ease-out 2s infinite}
+.cbBtn:hover,.cbBtn:focus-visible{animation:none}
+@keyframes cbShake{0%,12%,100%{transform:none}2%{transform:rotate(-12deg)}4%{transform:rotate(10deg)}6%{transform:rotate(-8deg)}8%{transform:rotate(6deg)}10%{transform:rotate(-3deg)}}
+@keyframes cbPulse{0%{opacity:.7;transform:scale(1)}18%,100%{opacity:0;transform:scale(1.6)}}
+@media(prefers-reduced-motion:reduce){.cbBtn,.cbBtn::before{animation:none}}
 .cbBtn.off{display:none}
 .cb{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:56;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100dvh - 90px));background:var(--giay);border-radius:22px;box-shadow:0 20px 60px rgba(10,38,34,.4);display:flex;flex-direction:column;overflow:hidden}
 .cb[hidden]{display:none}
@@ -391,6 +402,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
     </div>
     <p class="copy">Dữ liệu địa hình: SRTM (AWS Terrain Tiles). Đường và hồ: © OpenStreetMap contributors (ODbL). Toạ độ điểm đến đối chiếu Google Maps; liên kết điểm đến từ xanhmap.vn. Ảnh bìa bài báo thuộc về toà soạn tương ứng. Sa bàn dùng three.js và d3-contour.</p>
   </div>
+  <a class="seal" href="../#top" aria-label="Về đầu trang"><img src="../brand/logo-tron.svg" alt="Rừng phong hương · Ào ào lá đỏ" width="110" height="100" loading="lazy"></a>
 </footer><script>
 (function(){var nav=document.getElementById('nav'),bg=document.getElementById('burger');if(bg)bg.onclick=function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
 document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
