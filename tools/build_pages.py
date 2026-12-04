@@ -28,7 +28,7 @@ extra_css = '''<style>
 </style>'''
 def head(title, desc, canon, lang='vi', extra=''):
     return f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#0A2622">
+<title>{e(title)}</title><meta name="description" content="{e(desc)}"><meta name="robots" content="index, follow, max-image-preview:large"><meta name="theme-color" content="#142b25">
 <link rel="canonical" href="{SITE}{canon}"><meta property="og:type" content="website"><meta property="og:locale" content="{'vi_VN' if lang=='vi' else 'en_US'}"><meta property="og:site_name" content="Rừng phong hương · Ào ào lá đỏ">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{SITE}{canon}"><meta property="og:image" content="{SITE}/og.jpg"><meta name="twitter:card" content="summary_large_image">
 {icon_link}<link rel="alternate" type="application/rss+xml" title="Tin báo chí về rừng phong hương" href="../feed.xml">{extra}
