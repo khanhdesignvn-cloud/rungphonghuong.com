@@ -61,7 +61,7 @@ ld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "n
   "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i+1, "url": a['url'], "name": a['title']} for i, a in enumerate(items[:50])]}}, ensure_ascii=False)
 body = f'''{nav}<main class="pg"><div class="wrap">
 <div class="eyebrow">Tin tức &amp; báo chí</div><h1>Báo chí viết<br>về rừng phong.</h1>
-<p class="lead">Tổng hợp tiêu đề, ảnh bìa và đường dẫn bài đăng trên báo chính thống về rừng phong hương hồ Rào Quán, Khe Sanh. Bấm vào bài để đọc bản gốc tại toà soạn. Máy quét chạy mỗi 6 giờ; cập nhật gần nhất: {e(PRESS.get('updated','')[:16].replace('T',' '))}.</p>
+<p class="lead">Tổng hợp tiêu đề, ảnh bìa và đường dẫn bài đăng trên báo chính thống về rừng phong hương hồ Rào Quán, xã Hướng Phùng. Bấm vào bài để đọc bản gốc tại toà soạn. Máy quét chạy mỗi 6 giờ; cập nhật gần nhất: {e(PRESS.get('updated','')[:16].replace('T',' '))}.</p>
 <div class="flt"><input id="q" type="search" placeholder="Tìm trong tiêu đề" aria-label="Tìm bài"><select id="so" aria-label="Lọc theo nguồn"><option value="">Tất cả nguồn</option>{''.join(f'<option value="{e(d)}">{e(o)}</option>' for o, d in outs)}</select>
 <select id="sm" aria-label="Lọc theo tháng"><option value="">Mọi tháng</option>{''.join(f'<option value="{m}">{m[5:]}/{m[:4]}</option>' for m in months)}</select><a class="btn line" style="color:var(--dem);border-color:var(--dem)" href="../feed.xml">RSS</a></div>
 <p class="cnt" id="cnt"></p>
@@ -75,13 +75,13 @@ all.forEach(function(a){var ok=(!q||a.dataset.t.indexOf(q)>-1)&&(!o||a.dataset.o
 document.getElementById('cnt').textContent=tot+' bài';document.getElementById('more').style.display=tot>lim?'':'none'}
 ['q','so','sm'].forEach(function(i){document.getElementById(i).addEventListener('input',function(){lim=12;ap()})});
 document.getElementById('more').onclick=function(){lim+=12;ap()};ap();'''
-write('tin-tuc/index.html', head('Tin báo chí về rừng phong hương · Tổng hợp từ báo chính thống', 'Tổng hợp bài báo chính thống về rừng phong hương hồ Rào Quán, Khe Sanh, Quảng Trị: lọc theo nguồn và tháng, tự cập nhật mỗi 6 giờ.', '/tin-tuc/', extra=f'<script type="application/ld+json">{ld}</script>') + body + tail % js)
+write('tin-tuc/index.html', head('Tin báo chí về rừng phong hương · Tổng hợp từ báo chính thống', 'Tổng hợp bài báo chính thống về rừng phong hương hồ Rào Quán, xã Hướng Phùng, Quảng Trị: lọc theo nguồn và tháng, tự cập nhật mỗi 6 giờ.', '/tin-tuc/', extra=f'<script type="application/ld+json">{ld}</script>') + body + tail % js)
 
 # ---------- gioi-thieu ----------
 ALLOWN = ['Tuổi Trẻ', 'VnExpress', 'Dân trí', 'Tiền Phong', 'Nhân Dân', 'Thanh Niên', 'Lao Động', 'VietNamNet', 'VOV', 'VTV', 'VietnamPlus', 'Báo Quảng Trị', 'Báo Đà Nẵng', 'Báo Lâm Đồng', 'Báo Chính phủ', 'Báo Văn hoá', 'Vietnam.vn']
 about = f'''{nav}<main class="pg"><div class="wrap">
 <div class="eyebrow">Giới thiệu</div><h1>Thông tin<br>có nguồn.</h1>
-<p class="lead">rungphonghuong.com là trang thông tin độc lập về rừng phong hương hồ Rào Quán (xã Hướng Phùng và Khe Sanh, Quảng Trị): tổng hợp tin báo chí, chỉ đường và lưu ý an toàn cho người đi xem lá đỏ. Trang không phải của cơ quan nhà nước hay ban quản lý rừng.</p>
+<p class="lead">rungphonghuong.com là trang thông tin độc lập về rừng phong hương hồ Rào Quán (xã Hướng Phùng, Quảng Trị): tổng hợp tin báo chí, chỉ đường và lưu ý an toàn cho người đi xem lá đỏ. Trang không phải của cơ quan nhà nước hay ban quản lý rừng.</p>
 <h2>Trang này làm gì, không làm gì</h2>
 <ul><li>Làm: tổng hợp bài báo chính thống, chỉ đường bằng Google Maps và OpenStreetMap, giới thiệu điểm đến, nhắc quy tắc an toàn, hiển thị sa bàn 3D từ dữ liệu địa hình thật.</li>
 <li>Không làm: không bán tour, không báo giá, không nhận đặt dịch vụ, không thu hoa hồng từ bất kỳ điểm nào, không chạy quảng cáo.</li></ul>
@@ -114,13 +114,13 @@ write('gioi-thieu/index.html', head('Giới thiệu và quy chế biên tập ·
 def L(p, a=None, b=None): return f'https://www.google.com/maps/dir/?api=1&destination={p}&travelmode=driving' + (f'&origin={up.quote(a)}' if a else '')
 BEN = '16.7128354,106.6757503'
 en_items = ''.join(f'<li><a href="{e(a["url"])}" target="_blank" rel="noopener"><b>{e(a["title"])}</b></a> <span class="cnt">· {e(a.get("outlet",""))} · {fd(a.get("date",""))} (Vietnamese)</span></li>' for a in items[:12])
-faq = [('Where is the maple forest?', 'Around Rào Quán reservoir in Hướng Phùng and Khe Sanh communes, Quảng Trị Province, Vietnam, beside the western Hồ Chí Minh road. The boat landing at Km 13 is the access point. About 65 km from Đông Hà, 150 km from Huế and 250 km from Đà Nẵng.'),
+faq = [('Where is the maple forest?', 'Around Rào Quán reservoir in Hướng Phùng commune, Quảng Trị Province, Vietnam, beside the western Hồ Chí Minh road. The boat landing at Km 13 is the access point. About 65 km from Đông Hà, 150 km from Huế and 250 km from Đà Nẵng.'),
  ('When are the leaves red?', 'Leaves turn yellow, orange and then red from October to January, usually best from mid-December to early January. The peak lasts only 2–3 weeks and changes with the weather.'),
  ('Are boats running?', 'Per Vietnamese press: on 1 Dec 2026 authorities ordered unlicensed boats to stop; Hướng Phùng commune is piloting reopening from 4 Dec with life jackets and passenger limits. Rules change quickly, so check the latest notice and the linked articles.'),
  ('Is it safe?', 'Wear a life jacket on the water, never swim or wade among the trees, avoid thunderstorms, and stay on marked paths: Quảng Trị still has unexploded ordnance.'),
  ('Do you sell tours?', 'No. This is an independent information and directions site. It does not sell tours or quote prices.')]
 en_body = f'''{nav.replace('href="../#', 'href="#')}<main class="pg"><div class="wrap">
-<div class="eyebrow">English · Khe Sanh, Quảng Trị, Vietnam</div><h1>The red<br>maple forest.</h1>
+<div class="eyebrow">English · Hướng Phùng, Quảng Trị, Vietnam</div><h1>The red<br>maple forest.</h1>
 <p class="lead">An independent guide to the Phong Huong (sweet-gum / maple) forest around Rào Quán reservoir: press coverage, Google Maps directions and safety notes. <a href="../">Tiếng Việt</a></p>
 <h2>Latest notice (3 Dec 2026)</h2>
 <ul><li><b>1 Dec:</b> provincial police and Hướng Phùng authorities ordered unlicensed boats on Rào Quán reservoir to stop (VnExpress, Dân trí).</li>
@@ -134,14 +134,14 @@ en_body = f'''{nav.replace('href="../#', 'href="#')}<main class="pg"><div class=
 <p class="note" style="margin-top:30px">Independent site, not an official source. See <a href="../gioi-thieu/">editorial policy</a> (Vietnamese). Map data © OpenStreetMap contributors.</p>
 </div></main>{foot}'''
 fld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}, ensure_ascii=False)
-write('en/index.html', head('Phong Huong red maple forest, Khe Sanh · News, directions, safety', 'Independent English guide to the Phong Huong red-leaf forest at Rào Quán reservoir, Quảng Trị: press coverage, Google Maps directions, boat status and safety.', '/en/', 'en',
+write('en/index.html', head('Phong Huong red maple forest, Hướng Phùng · News, directions, safety', 'Independent English guide to the Phong Huong red-leaf forest at Rào Quán reservoir, Quảng Trị: press coverage, Google Maps directions, boat status and safety.', '/en/', 'en',
   extra=f'<script type="application/ld+json">{fld}</script><link rel="alternate" hreflang="vi" href="{SITE}/"><link rel="alternate" hreflang="en" href="{SITE}/en/">') + en_body + tail % '')
 
 # ---------- feed + sitemap ----------
 def rfc(d):
     try: return dt.datetime.fromisoformat(d).strftime('%a, %d %b %Y 00:00:00 +0700')
     except Exception: return ''
-rss = ['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Tin báo chí về rừng phong hương</title>', f'<link>{SITE}/tin-tuc/</link><description>Tổng hợp bài báo chính thống về rừng phong hương hồ Rào Quán, Khe Sanh</description><language>vi</language>']
+rss = ['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Tin báo chí về rừng phong hương</title>', f'<link>{SITE}/tin-tuc/</link><description>Tổng hợp bài báo chính thống về rừng phong hương hồ Rào Quán, xã Hướng Phùng</description><language>vi</language>']
 for a in items[:50]:
     rss.append(f'<item><title>{e(a["title"])}</title><link>{e(a["url"])}</link><guid>{e(a["url"])}</guid><source url="{e(a["url"])}">{e(a.get("outlet",""))}</source><pubDate>{rfc(a.get("date",""))}</pubDate></item>')
 rss.append('</channel></rss>')

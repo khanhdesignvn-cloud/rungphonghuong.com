@@ -201,7 +201,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 @media(max-width:960px){.poigrid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.poigrid{grid-template-columns:1fr}}
 .poi{background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:8px}
-.poi.hide{display:none}
+.poi.hide{display:none}.poi{overflow:hidden}.poi .pm{margin:-20px -20px 6px;height:150px;position:relative;overflow:hidden}.poi .pm img{width:100%;height:100%;object-fit:cover;display:block}.poi .pm.g{background:linear-gradient(135deg,var(--c),#1a2a26);display:flex;align-items:center;justify-content:center;opacity:.92}.poi .pm.g span{font-size:44px;color:#fff;opacity:.9}.poi .pm.g em{position:absolute;right:12px;bottom:8px;font:11px/1 monospace;color:#fff;opacity:.75;font-style:normal}
 .poi .tag{display:flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mo)}
 .poi .tag i{width:9px;height:9px;border-radius:50%}
 .poi h3{font-size:23px;line-height:1.05}
@@ -350,6 +350,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
 .mfilt i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 #lmap{width:100%;height:100%;min-height:360px;background:#0d3530}
 .leaflet-popup-content{font-family:var(--body);font-size:14px}.leaflet-popup-content a{color:var(--do)}
+.addr{margin:0 0 12px;color:var(--mut,#cfc9b8);font-size:.95rem;line-height:1.6}.addr b{color:#EFCB8F}.leaflet-popup-content .pa{margin:4px 0 2px;font-size:13px}.leaflet-popup-content .pc{font-size:12px;color:#666;margin-bottom:4px}
 </style><style>
 .pg{padding:120px 0 70px}.pg h1{font-size:clamp(40px,8vw,84px);margin:8px 0 18px}.pg .lead{max-width:760px}
 .pg h2{font-size:clamp(26px,4.4vw,40px);margin:46px 0 12px}.pg p{margin:0 0 12px;max-width:760px}.pg ul{max-width:760px;padding-left:20px}.pg li{margin:6px 0}
@@ -375,7 +376,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
   </div>
 </nav><main class="pg"><div class="wrap">
 <div class="eyebrow">Giới thiệu</div><h1>Thông tin<br>có nguồn.</h1>
-<p class="lead">rungphonghuong.com là trang thông tin độc lập về rừng phong hương hồ Rào Quán (xã Hướng Phùng và Khe Sanh, Quảng Trị): tổng hợp tin báo chí, chỉ đường và lưu ý an toàn cho người đi xem lá đỏ. Trang không phải của cơ quan nhà nước hay ban quản lý rừng.</p>
+<p class="lead">rungphonghuong.com là trang thông tin độc lập về rừng phong hương hồ Rào Quán (xã Hướng Phùng, Quảng Trị): tổng hợp tin báo chí, chỉ đường và lưu ý an toàn cho người đi xem lá đỏ. Trang không phải của cơ quan nhà nước hay ban quản lý rừng.</p>
 <h2>Trang này làm gì, không làm gì</h2>
 <ul><li>Làm: tổng hợp bài báo chính thống, chỉ đường bằng Google Maps và OpenStreetMap, giới thiệu điểm đến, nhắc quy tắc an toàn, hiển thị sa bàn 3D từ dữ liệu địa hình thật.</li>
 <li>Không làm: không bán tour, không báo giá, không nhận đặt dịch vụ, không thu hoa hồng từ bất kỳ điểm nào, không chạy quảng cáo.</li></ul>
@@ -404,7 +405,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid rgba(246,231,201,.12);padding
   <div class="wrap">
     <div>
       <a class="logo" href="../#top"><img src="../brand/logo-rung-phong-huong-ngang.svg" alt="Rừng phong hương · Ào ào lá đỏ" width="216" style="height:52px" height="55"></a>
-      <p>Trang thông tin du lịch độc lập về rừng phong hương hồ Rào Quán, Khe Sanh, Quảng Trị. Không phải trang chính thức của cơ quan nhà nước hay ban quản lý rừng.</p>
+      <p>Trang thông tin du lịch độc lập về rừng phong hương hồ Rào Quán, xã Hướng Phùng, Quảng Trị. Không phải trang chính thức của cơ quan nhà nước hay ban quản lý rừng.</p>
     </div>
     <div>
       <h4>Khám phá</h4>
